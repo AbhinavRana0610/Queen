@@ -103,13 +103,24 @@ export function HeroSection() {
                 scale: 1.025,
                 transition: { duration: 0.35 },
               }}
-              className="relative w-[320px] md:w-[380px] lg:w-[450px] xl:w-[510px] 2xl:w-[560px] max-w-[45vw] aspect-square cursor-pointer"
+              className="relative w-[320px] md:w-[380px] lg:w-[450px] xl:w-[500px] 2xl:w-[540px] max-w-[45vw] aspect-square cursor-pointer group"
             >
+              {/* Layer 1: Wide Ambient Warm Halo Aura (Soft #CEB396 diffusion radiating into room) */}
               <div
-                className="relative w-full h-full"
+                className="absolute -inset-6 sm:-inset-10 lg:-inset-14 rounded-full bg-[radial-gradient(circle,_rgba(206,179,150,0.85)_0%,_rgba(206,179,150,0.48)_45%,_rgba(184,153,120,0.22)_70%,_transparent_85%)] blur-3xl pointer-events-none transition-all duration-500 group-hover:scale-110"
+              />
+
+              {/* Layer 2: Concentrated Warm #CEB396 Back-Glow */}
+              <div
+                className="absolute -inset-2 sm:-inset-4 rounded-full bg-[radial-gradient(circle,_rgba(206,179,150,0.92)_0%,_rgba(195,166,134,0.58)_50%,_rgba(184,153,120,0.25)_75%,_transparent_90%)] blur-xl pointer-events-none transition-all duration-500 group-hover:scale-105"
+              />
+
+              {/* Layer 3: Circular Interior Collage with warm depth */}
+              <div
+                className="relative z-10 w-full h-full"
                 style={{
                   filter:
-                    "drop-shadow(0 24px 45px rgba(35, 25, 15, 0.35)) drop-shadow(0 8px 18px rgba(35, 25, 15, 0.2)) drop-shadow(0 0 25px rgba(206, 179, 150, 0.2))",
+                    "drop-shadow(0 20px 40px rgba(40, 30, 20, 0.35)) drop-shadow(0 8px 18px rgba(40, 30, 20, 0.2)) drop-shadow(0 0 30px rgba(206, 179, 150, 0.5))",
                 }}
               >
                 <Image
@@ -118,7 +129,7 @@ export function HeroSection() {
                   fill
                   className="object-contain"
                   priority
-                  sizes="(max-width: 768px) 320px, (max-width: 1024px) 380px, (max-width: 1280px) 450px, (max-width: 1536px) 510px, 560px"
+                  sizes="(max-width: 768px) 320px, (max-width: 1024px) 380px, (max-width: 1280px) 450px, (max-width: 1536px) 500px, 540px"
                 />
               </div>
             </motion.div>
