@@ -249,7 +249,7 @@ export function Header() {
             {/* Desktop CTA */}
             <Link
               href="/contact"
-              className="hidden lg:inline-flex items-center justify-center px-5 py-2 text-[13px] text-charcoal tracking-wide bg-white/70 backdrop-blur-sm border border-charcoal/40 hover:border-charcoal hover:bg-charcoal hover:text-ivory transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)] rounded-full"
+              className="hidden lg:inline-flex items-center justify-center px-5 py-2 text-[13px] text-white tracking-wide bg-[#5D3C18] border border-[#5D3C18] hover:bg-black hover:border-black transition-all duration-300 shadow-[0_2px_8px_rgba(93,60,24,0.25)] hover:shadow-[0_4px_12px_rgba(0,0,0,0.3)] rounded-full font-medium"
             >
               Discuss Your Project
             </Link>
@@ -394,7 +394,7 @@ export function Header() {
               <div className="mt-8">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center px-8 py-3 text-xs uppercase tracking-widest bg-charcoal text-ivory hover:bg-bronze transition-all duration-300 rounded-full"
+                  className="inline-flex items-center justify-center px-8 py-3 text-xs uppercase tracking-widest bg-[#5D3C18] text-white hover:bg-black transition-all duration-300 rounded-full shadow-md font-medium"
                 >
                   Discuss Your Project &rarr;
                 </Link>
