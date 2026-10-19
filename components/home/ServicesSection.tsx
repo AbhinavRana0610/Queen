@@ -4,10 +4,11 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { services } from "@/lib/data";
+import { featuredServices } from "@/lib/data";
 
 export function ServicesSection() {
-  const total = services.length;
+  const displayServices = featuredServices;
+  const total = displayServices.length;
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -109,14 +110,14 @@ export function ServicesSection() {
                 href="/services"
                 className="text-xs sm:text-[13px] text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide font-normal"
               >
-                Explore our services &#8599;
+                Explore all 10 services &#8599;
               </Link>
             </div>
           </div>
 
-          {/* Center Main Columns Gallery: 5 Horizontal Expanding Panels */}
+          {/* Center Main Columns Gallery: Horizontal Expanding Panels */}
           <div className="w-full flex-1 min-h-0 max-h-[520px] flex flex-col md:flex-row gap-2 sm:gap-2.5 items-stretch my-auto overflow-hidden">
-            {services.map((service, index) => {
+            {displayServices.map((service, index) => {
               const isActive = index === activeIndex;
 
               return (
@@ -235,7 +236,7 @@ export function ServicesSection() {
 
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-4 sm:px-5 py-2 sm:py-2.5 hover:bg-bronze transition-colors duration-200"
+              className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-4 sm:px-5 py-2 sm:py-2.5 hover:bg-bronze transition-colors duration-200 rounded-full"
             >
               Discuss your project
               <span aria-hidden="true">&#8599;</span>

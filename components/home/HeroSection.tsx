@@ -43,7 +43,7 @@ export function HeroSection() {
             >
               <span className="w-7 sm:w-8 h-[1px] bg-charcoal/50 inline-block" />
               <span className="text-[10px] sm:text-[11px] lg:text-xs uppercase tracking-[0.22em] text-charcoal/70 font-medium">
-                Interior Design Studio
+                Spaces. Interiors. Craft.
               </span>
             </motion.div>
 
@@ -56,9 +56,9 @@ export function HeroSection() {
             >
               <span>Thoughtfully</span>
               <br />
-              <span>imagined.</span>
+              <span>designed.</span>
               <br />
-              <span className="italic font-normal">Beautifully lived.</span>
+              <span className="italic font-normal">Aesthetically refined.</span>
             </motion.h1>
 
             {/* Subheading */}
@@ -68,7 +68,7 @@ export function HeroSection() {
               transition={{ duration: 0.65, delay: 0.4 }}
               className="text-charcoal/80 text-sm sm:text-base lg:text-lg font-normal max-w-md sm:max-w-lg mb-5 sm:mb-6 lg:mb-7 leading-relaxed"
             >
-              Warm, refined spaces. Designed around you.
+              Interior design & 3D visualisation studio translating ideas into well-planned, timeless spaces.
             </motion.p>
 
             {/* Action Buttons */}
@@ -80,7 +80,7 @@ export function HeroSection() {
             >
               <Link
                 href="/projects"
-                className="inline-flex items-center gap-2.5 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-6 sm:px-7 py-3 hover:bg-bronze transition-colors duration-200"
+                className="inline-flex items-center gap-2.5 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-6 sm:px-7 py-3 hover:bg-bronze transition-colors duration-200 rounded-full"
               >
                 Explore Projects
                 <span aria-hidden="true">&rarr;</span>
@@ -112,7 +112,7 @@ export function HeroSection() {
               }}
               className="relative w-[280px] md:w-[320px] lg:w-[380px] xl:w-[430px] aspect-square cursor-pointer group"
             >
-              {/* Layer 1: Ambient Golden Halo Aura (Wide soft diffusion, gently breathing) */}
+              {/* Layer 1: Ambient Warm Halo Aura (Soft #CEB396 diffusion, gently breathing) */}
               <motion.div
                 animate={{
                   opacity: [0.75, 1, 0.75],
@@ -123,29 +123,29 @@ export function HeroSection() {
                   repeat: Infinity,
                   ease: "easeInOut",
                 }}
-                className="absolute -inset-4 sm:-inset-6 rounded-full bg-[radial-gradient(circle,_rgba(245,190,65,0.7)_0%,_rgba(217,130,20,0.5)_40%,_rgba(180,83,9,0.3)_70%,_transparent_85%)] blur-2xl pointer-events-none transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
+                className="absolute -inset-4 sm:-inset-6 rounded-full bg-[radial-gradient(circle,_rgba(206,179,150,0.65)_0%,_rgba(206,179,150,0.38)_45%,_rgba(184,153,120,0.2)_70%,_transparent_85%)] blur-2xl pointer-events-none transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
               />
 
-              {/* Layer 2: Concentrated Luxury Golden Back-Shadow (Intense warm gold radiance) */}
+              {/* Layer 2: Concentrated Luxury #CEB396 Back-Shadow */}
               <div
                 className="absolute inset-[3.4%] rounded-full pointer-events-none transition-all duration-500 group-hover:scale-105"
                 style={{
                   background:
-                    "radial-gradient(circle, rgba(255, 215, 0, 0.45) 0%, rgba(212, 160, 23, 0.38) 50%, rgba(184, 134, 11, 0.28) 80%, transparent 100%)",
+                    "radial-gradient(circle, rgba(206, 179, 150, 0.5) 0%, rgba(195, 166, 134, 0.35) 50%, rgba(175, 145, 115, 0.2) 80%, transparent 100%)",
                   boxShadow:
-                    "0 0 35px 12px rgba(245, 180, 50, 0.65), 0 0 80px 28px rgba(217, 130, 20, 0.5), 0 22px 65px 18px rgba(180, 83, 9, 0.5), 0 0 140px 50px rgba(251, 191, 36, 0.35)",
+                    "0 0 35px 10px rgba(206, 179, 150, 0.55), 0 0 70px 24px rgba(206, 179, 150, 0.38), 0 20px 50px 14px rgba(168, 138, 107, 0.35), 0 0 110px 40px rgba(206, 179, 150, 0.25)",
                 }}
               />
 
-              {/* Layer 3: Architectural Golden Rim Accent Ring (Aligned exactly to circle circumference) */}
-              <div className="absolute inset-[3.4%] rounded-full border-[1.5px] border-[#F5BE41]/70 shadow-[inset_0_0_22px_rgba(245,190,65,0.4),0_0_22px_rgba(245,190,65,0.55)] pointer-events-none transition-all duration-500 group-hover:border-[#F5BE41] group-hover:shadow-[inset_0_0_28px_rgba(245,190,65,0.6),0_0_35px_rgba(245,190,65,0.75)]" />
+              {/* Layer 3: Architectural #CEB396 Rim Accent Ring */}
+              <div className="absolute inset-[3.4%] rounded-full border-[1.5px] border-[#CEB396]/70 shadow-[inset_0_0_18px_rgba(206,179,150,0.35),0_0_18px_rgba(206,179,150,0.4)] pointer-events-none transition-all duration-500 group-hover:border-[#CEB396] group-hover:shadow-[inset_0_0_24px_rgba(206,179,150,0.5),0_0_28px_rgba(206,179,150,0.6)]" />
 
-              {/* Layer 4: Circular Collage Image with multi-layer golden drop-shadow */}
+              {/* Layer 4: Circular Collage Image with #CEB396 multi-layer drop-shadow */}
               <div
                 className="relative z-10 w-full h-full"
                 style={{
                   filter:
-                    "drop-shadow(0 0 24px rgba(245, 190, 65, 0.7)) drop-shadow(0 14px 38px rgba(200, 120, 20, 0.55)) drop-shadow(0 25px 55px rgba(140, 70, 10, 0.45))",
+                    "drop-shadow(0 0 20px rgba(206, 179, 150, 0.6)) drop-shadow(0 14px 32px rgba(184, 153, 120, 0.45)) drop-shadow(0 22px 45px rgba(140, 115, 90, 0.35))",
                 }}
               >
                 <Image

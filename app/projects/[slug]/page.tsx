@@ -228,7 +228,7 @@ export default async function ProjectDetailPage(
               <Reveal delay={0.2}>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center px-8 py-3.5 bg-ivory text-charcoal text-sm tracking-wide hover:bg-white transition-colors duration-300 rounded-sm w-fit"
+                  className="inline-flex items-center justify-center px-8 py-3.5 bg-ivory text-charcoal text-sm tracking-wide hover:bg-white transition-colors duration-300 rounded-full w-fit font-medium"
                 >
                   Start Your Project
                 </Link>

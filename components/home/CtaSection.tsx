@@ -44,13 +44,13 @@ export function CtaSection() {
           <div className="flex flex-col sm:flex-row gap-3.5 sm:gap-4 justify-center">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 bg-ivory text-charcoal text-xs sm:text-[13px] tracking-wide hover:bg-white transition-colors duration-300 rounded-sm font-medium"
+              className="inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 bg-ivory text-charcoal text-xs sm:text-[13px] tracking-wide hover:bg-white transition-colors duration-300 rounded-full font-medium"
             >
               Get in Touch
             </Link>
             <a
               href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
-              className="inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 border border-ivory/30 text-ivory text-xs sm:text-[13px] tracking-wide hover:bg-ivory/10 transition-colors duration-300 rounded-sm font-medium"
+              className="inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 border border-ivory/30 text-ivory text-xs sm:text-[13px] tracking-wide hover:bg-ivory/10 transition-colors duration-300 rounded-full font-medium"
             >
               {siteConfig.phone}
             </a>

@@ -3,14 +3,14 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { siteConfig } from "@/lib/data";
+import { siteConfig, founder } from "@/lib/data";
 
 const footerLinks = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
+  { href: "/about", label: "About Us" },
   { href: "/services", label: "Services" },
   { href: "/projects", label: "Projects" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export function Footer() {
@@ -27,7 +27,7 @@ export function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8">
           {/* Brand column */}
           <div className="lg:col-span-5">
-            <Link href="/" className="inline-flex items-center gap-3 mb-4">
+            <Link href="/" className="inline-flex items-center gap-3 mb-2">
               <Image
                 src="/Logo Final.png"
                 alt={`${siteConfig.name} monogram`}
@@ -39,8 +39,14 @@ export function Footer() {
                 Quintessence
               </span>
             </Link>
-            <p className="text-ivory/50 text-sm leading-relaxed max-w-sm mt-3">
+            <p className="text-xs uppercase tracking-[0.2em] text-ivory/40 font-mono mb-3">
+              {siteConfig.tagline}
+            </p>
+            <p className="text-ivory/50 text-sm leading-relaxed max-w-sm">
               {siteConfig.description}
+            </p>
+            <p className="text-xs text-ivory/40 mt-4">
+              Led by {founder.name} &mdash; {founder.role}
             </p>
           </div>
 
@@ -88,7 +94,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-sm text-ivory/60 hover:text-ivory transition-colors duration-300"
                 >
-                  Behance ↗
+                  Behance ({siteConfig.behanceDisplay}) ↗
                 </a>
               </li>
               <li>
@@ -98,7 +104,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-sm text-ivory/60 hover:text-ivory transition-colors duration-300"
                 >
-                  WhatsApp ↗
+                  WhatsApp ({siteConfig.phoneRaw}) ↗
                 </a>
               </li>
             </ul>
@@ -112,7 +118,7 @@ export function Footer() {
             © {currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <p className="text-xs text-ivory/30">
-            Crafted with care for spaces that matter.
+            {siteConfig.tagline} &bull; Crafted with care for spaces that matter.
           </p>
         </div>
       </div>

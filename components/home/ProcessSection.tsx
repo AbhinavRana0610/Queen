@@ -451,7 +451,7 @@ export function ProcessSection() {
             {/* CTA Button */}
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-5 sm:px-6 py-2.5 sm:py-3 hover:bg-bronze transition-colors duration-200"
+              className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-5 sm:px-6 py-2.5 sm:py-3 hover:bg-bronze transition-colors duration-200 rounded-full"
             >
               Begin your project
               <span aria-hidden="true">&#8599;</span>

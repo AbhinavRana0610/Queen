@@ -13,14 +13,14 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs uppercase tracking-widest px-8 py-4 hover:bg-bronze transition-colors"
+            className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs uppercase tracking-widest px-8 py-4 hover:bg-bronze transition-colors rounded-full"
           >
             Return to Homepage
             <span aria-hidden="true">&rarr;</span>
           </Link>
           <Link
             href="/projects"
-            className="inline-flex items-center gap-2 border border-charcoal/30 text-charcoal text-xs uppercase tracking-widest px-8 py-4 hover:border-charcoal transition-colors"
+            className="inline-flex items-center gap-2 border border-charcoal/30 text-charcoal text-xs uppercase tracking-widest px-8 py-4 hover:border-charcoal transition-colors rounded-full"
           >
             Explore Projects
           </Link>

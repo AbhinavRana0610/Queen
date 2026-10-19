@@ -28,9 +28,9 @@ export function ProjectGrid({ projects, categories }: ProjectGridProps) {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-4 py-2 text-sm tracking-wide transition-all duration-300 rounded-sm ${
+              className={`px-5 py-2 text-sm tracking-wide transition-all duration-300 rounded-full ${
                 activeCategory === cat
-                  ? "bg-charcoal text-ivory"
+                  ? "bg-charcoal text-ivory shadow-sm"
                   : "bg-beige/50 text-charcoal/60 hover:bg-beige hover:text-charcoal"
               }`}
               aria-pressed={activeCategory === cat}
@@ -42,7 +42,7 @@ export function ProjectGrid({ projects, categories }: ProjectGridProps) {
       )}
 
       {/* Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
         <AnimatePresence mode="popLayout">
           {filtered.map((project) => (
             <motion.div
@@ -57,20 +57,38 @@ export function ProjectGrid({ projects, categories }: ProjectGridProps) {
                 href={`/projects/${project.slug}`}
                 className="group block"
               >
-                <div className="relative aspect-[4/3] img-zoom rounded-sm overflow-hidden">
+                <div className="relative aspect-[4/3] img-zoom rounded-sm overflow-hidden bg-[#EAE5DC]">
                   <Image
                     src={project.coverImage}
                     alt={project.coverAlt}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/20 transition-all duration-500" />
+                  
+                  {/* Status Overlay Badge */}
+                  <div className="absolute top-4 left-4 z-10">
+                    <span
+                      className={`inline-flex items-center gap-1.5 px-3 py-1 text-[11px] uppercase tracking-wider font-mono rounded-[2px] backdrop-blur-md shadow-sm border ${
+                        project.status === "ongoing"
+                          ? "bg-[#292722]/85 text-amber-200 border-amber-300/30"
+                          : project.status === "concept"
+                          ? "bg-[#292722]/85 text-ivory border-white/20"
+                          : "bg-[#FAF8F5]/90 text-charcoal border-beige/80"
+                      }`}
+                    >
+                      {project.status === "ongoing" && (
+                        <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+                      )}
+                      {project.statusLabel || (project.status === "ongoing" ? "Ongoing Project" : "Completed Project")}
+                    </span>
+                  </div>
                 </div>
 
                 <div className="flex items-start justify-between mt-4 gap-4">
                   <div>
-                    <h3 className="font-display text-xl lg:text-2xl group-hover:text-bronze transition-colors duration-300">
+                    <h3 className="font-display text-xl lg:text-2xl text-charcoal group-hover:text-bronze transition-colors duration-300">
                       {project.title}
                     </h3>
                     <p className="text-sm text-charcoal/50 mt-1">
@@ -79,7 +97,7 @@ export function ProjectGrid({ projects, categories }: ProjectGridProps) {
                     </p>
                   </div>
                   {project.status === "ongoing" && (
-                    <span className="badge-ongoing mt-1">Ongoing</span>
+                    <span className="badge-ongoing mt-1">In Progress</span>
                   )}
                 </div>
               </Link>

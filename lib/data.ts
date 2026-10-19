@@ -1,9 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // Quintessence Atelier — Central Data Source
-// All portfolio projects, services, and site-wide configuration.
-// To add a project: add an entry to the `projects` array below.
-// To reorder: change the `displayOrder` value.
-// To remove: delete the entry from the array.
+// Interior design and 3D visualisation studio.
+// Tagline: Spaces. Interiors. Craft.
 // ─────────────────────────────────────────────────────────────
 
 export type ProjectStatus = 'completed' | 'ongoing' | 'concept';
@@ -19,6 +17,7 @@ export interface Project {
   title: string;
   category: string;
   status: ProjectStatus;
+  statusLabel?: string;
   location?: string;
   year?: string;
   coverImage: string;
@@ -33,14 +32,27 @@ export interface Project {
   displayOrder: number;
 }
 
+export interface ServiceProcessStep {
+  title: string;
+  desc: string;
+}
+
 export interface Service {
   number: string;
   title: string;
+  shortTitle: string;
   description: string;
   shortDescription?: string;
+  longDescription?: string;
+  idealFor?: string;
   image?: string;
   insetDetail?: string;
   slug: string;
+  featured?: boolean;
+  scope?: string[];
+  deliverables?: string[];
+  processSteps?: ServiceProcessStep[];
+  forFirms?: boolean;
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -48,13 +60,18 @@ export interface Service {
 // ─────────────────────────────────────────────────────────────
 export const siteConfig = {
   name: 'Quintessence Atelier',
-  tagline: 'Interior Design Studio',
+  tagline: 'Spaces. Interiors. Craft.',
   description:
-    'Quintessence Atelier is an interior design studio creating thoughtful, refined spaces that balance beauty with purposeful living.',
+    'Quintessence Atelier is an interior design studio focused on creating thoughtfully designed, functional and aesthetically refined spaces. We work across interior design and 3D visualisation, helping clients and design firms translate ideas into well-planned, visually compelling spaces.',
+  approach:
+    'Our approach combines creativity, functionality, material exploration and attention to detail to create designs that feel timeless and personal.',
   phone: '+91 9654042979',
+  phoneRaw: '9654042979',
   email: 'quintessence.info18@gmail.com',
   behance: 'https://www.behance.net/radhikakushwah',
+  behanceDisplay: 'behance.net/radhikakushwah',
   whatsapp: 'https://wa.me/919654042979',
+  address: 'Studio Consultations • Delhi NCR, India (Available by Appointment)',
   /** Set this to the production domain when known */
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://quintessenceatelier.com',
   /** Google Analytics measurement ID */
@@ -62,9 +79,357 @@ export const siteConfig = {
 } as const;
 
 // ─────────────────────────────────────────────────────────────
+// Founder & Team Details
+// ─────────────────────────────────────────────────────────────
+export const founder = {
+  name: 'Radhika Kushwah',
+  role: 'Founder & Principal Designer',
+  image: '/founder-img.png',
+  profile:
+    'Interior Designer and Principal Designer at Quintessence Atelier, with experience in interior design, spatial planning, furniture design and 3D visualisation.',
+  bio:
+    'Radhika Kushwah leads Quintessence Atelier with a deep conviction that great design lies in the harmonious balance of aesthetics, function, and fine craft. With specialized expertise spanning spatial planning, custom furniture detailing, and photorealistic 3D visualisation, she works closely with private clients, architectural practices, and design firms to shape enduring, personal spaces.',
+  behance: 'https://www.behance.net/radhikakushwah',
+  studioModel:
+    'The studio currently operates with a flexible, project-based approach, collaborating with specialized craftspeople, artisans, and architectural consultants as required for each unique commission.',
+} as const;
+
+// ─────────────────────────────────────────────────────────────
+// Studio Philosophy & Beliefs
+// ─────────────────────────────────────────────────────────────
+export const studioBeliefs = {
+  foundation:
+    'Quintessence Atelier was founded with the belief that great design lies in the balance between aesthetics, functionality and craftsmanship.',
+  philosophy:
+    'We approach every space as an opportunity to create something meaningful, where materials, proportions, lighting and details come together to form a cohesive experience.',
+  vision:
+    'Our vision is to create thoughtfully designed spaces that reflect the people who inhabit them while maintaining a strong sense of purpose, character and timeless appeal.',
+  mission:
+    'Our mission is to deliver creative, detail-oriented and functional design solutions through a collaborative and personalised approach.',
+  approach:
+    'Our approach combines creativity, functionality, material exploration and attention to detail to create designs that feel timeless and personal.',
+  turnkeyNote:
+    'Execution and turnkey services can be discussed based on the project scope and requirements.',
+} as const;
+
+// ─────────────────────────────────────────────────────────────
+// 10 Core Services Offered
+// ─────────────────────────────────────────────────────────────
+export const services: Service[] = [
+  {
+    number: '01',
+    title: 'Residential Interior Design',
+    shortTitle: 'Residential Interiors',
+    description:
+      'Complete residential interior design solutions tailored to the rhythms of daily living — encompassing spatial planning, material selection, bespoke furnishings, and art curation brought together with a cohesive, enduring design vision.',
+    shortDescription:
+      'Bespoke living environments tailored to personal daily rhythms and refined comfort.',
+    longDescription:
+      'Our residential practice is rooted in creating deeply personal sanctuaries that celebrate the harmony between architectural proportion and tactile material warmth. Every residence is tailored around your daily routines, natural daylight trajectories, and intimate moments of gathering.',
+    idealFor:
+      'Private homeowners, luxury penthouses, duplex residences, and bespoke family villas looking for cohesive, timeless spaces.',
+    image: '/images/service-interior-design.jpg',
+    insetDetail: '/images/service-material-palette.jpg',
+    slug: 'residential-interior-design',
+    featured: true,
+    scope: ['Private Residences', 'Luxury Penthouses', 'Bespoke Apartments', 'Villas & Holiday Homes'],
+    deliverables: [
+      'Complete spatial layout & zoning plans',
+      'Custom architectural millwork & cabinetry designs',
+      'Material palettes, stone specifications & finish schedules',
+      'Layered ambient, task, and accent lighting layouts',
+      'Curated furniture, bespoke rugs & window drapery curation',
+      'Full design documentation & site contractor coordination',
+    ],
+    processSteps: [
+      { title: 'Discovery & Spatial Brief', desc: 'Understanding your living patterns, aesthetic aspirations, family requirements, and site architecture.' },
+      { title: 'Concept Direction & 3D Previews', desc: 'Translating early ideas into tactile moodboards, spatial layouts, and photorealistic 3D visualisations.' },
+      { title: 'Technical Detailing & Specifications', desc: 'Developing comprehensive working drawings, joinery details, and exact material procurement schedules.' },
+      { title: 'Site Coordination & Final Styling', desc: 'Collaborating on-site with contractors, managing finish alignment, and curating the final art and decor layers.' },
+    ],
+  },
+  {
+    number: '02',
+    title: 'Commercial Interior Design',
+    shortTitle: 'Commercial Interiors',
+    description:
+      'Thoughtful commercial environments that strengthen brand identity, elevate customer experience, and enhance day-to-day workplace flow for teams and clients alike.',
+    shortDescription:
+      'Immersive commercial venues and boutique spaces that elevate presence and purpose.',
+    longDescription:
+      'Commercial spaces must seamlessly embody brand identity while establishing fluid functional flow for customers, guests, and operational teams. We design immersive environments that leave an unforgettable first impression and foster meaningful human interaction.',
+    idealFor:
+      'Boutique retail brands, creative studios, modern hospitality spaces, and executive workplace venues seeking distinct aesthetic presence.',
+    image: '/images/project-commercial.jpg',
+    insetDetail: '/images/project-dining.jpg',
+    slug: 'commercial-interior-design',
+    featured: true,
+    scope: ['Boutique Retail', 'Creative Studios', 'Hospitality & Dining', 'Executive Workspaces'],
+    deliverables: [
+      'Brand-aligned concept direction & spatial narratives',
+      'Customer journey mapping & circulation optimization',
+      'Sculptural reception desks & bespoke retail display systems',
+      'High-traffic durable material & finish specifications',
+      'Commercial lighting schemes & acoustic integration',
+      'Comprehensive architectural working drawings for vendors',
+    ],
+    processSteps: [
+      { title: 'Brand Alignment & Flow Analysis', desc: 'Analyzing brand values, operational dynamics, customer touchpoints, and spatial requirements.' },
+      { title: 'Experiential Zoning & 3D Renders', desc: 'Drafting customer journey circulation paths and photorealistic renders of feature moments.' },
+      { title: 'Commercial Specifications', desc: 'Selecting certified durable finishes, architectural joinery, and specialized retail lighting.' },
+      { title: 'Turnkey Handover & Fit-Out Oversight', desc: 'Directing contractor installations and styling the space for operational readiness.' },
+    ],
+  },
+  {
+    number: '03',
+    title: 'Space Planning and Layout Design',
+    shortTitle: 'Space Planning & Layout',
+    description:
+      'Strategic spatial analysis, circulation ergonomics, and layout design that maximises flow, functionality, and natural daylight while honouring the architectural character of every room.',
+    shortDescription:
+      'Strategic spatial flow, layout optimization, and architectural harmony.',
+    longDescription:
+      'Space planning is the architectural foundation of exceptional interior design. We analyze structural boundaries, daylight angles, sightlines, and human movement to establish layouts that maximize spatial breathing room and intuitive functionality.',
+    idealFor:
+      'New construction builds, bare-shell properties, and floorplan renovations where optimizing flow and volume is paramount.',
+    image: '/images/service-space-planning.jpg',
+    insetDetail: '/images/detail-travertine-table.jpg',
+    slug: 'space-planning-layout-design',
+    featured: true,
+    scope: ['Functional Zoning', 'Circulation & Flow Analysis', 'Ergonomic Space Optimisation', 'Furniture Layouts'],
+    deliverables: [
+      'Multiple spatial layout options & zoning schemes',
+      'Ergonomic circulation & clearance pathway mapping',
+      'Structural wall partition and opening recommendations',
+      'Optimal furniture orientation & focal point alignment',
+      'Electrical point positioning & daylight harvesting plans',
+    ],
+    processSteps: [
+      { title: 'Architectural Survey & Measure', desc: 'Precise dimensioning, reviewing structural columns, services, and fenestrations.' },
+      { title: 'Zoning & Circulation Studies', desc: 'Testing multiple spatial configurations to find the optimal flow and volumetric balance.' },
+      { title: 'Final CAD Layout Approval', desc: 'Delivering millimeter-accurate dimensioned CAD layout drawings ready for execution.' },
+    ],
+  },
+  {
+    number: '04',
+    title: 'Concept Development and Design Consultation',
+    shortTitle: 'Concept & Consultation',
+    description:
+      'Early-stage creative discovery, mood curation, thematic direction, and design consultation — ideal for clients and developers seeking clear aesthetic clarity and professional direction.',
+    shortDescription:
+      'Creative direction, mood palettes, and strategic design advisory.',
+    longDescription:
+      'Early-stage concept development clarifies creative vision, avoids costly aesthetic missteps, and sets the tone for your entire project. Through focused consultative workshops, we formulate bespoke mood directions, cohesive color stories, and spatial frameworks.',
+    idealFor:
+      'Clients, developers, and homeowners seeking professional aesthetic clarity, direction, and feasibility before committing to full build.',
+    image: '/images/studio-about.jpg',
+    insetDetail: '/images/service-material-palette.jpg',
+    slug: 'concept-development-design-consultation',
+    featured: false,
+    scope: ['Mood & Theme Boards', 'Design Direction Workshops', 'Aesthetic Consultation', 'Spatial Feasibility'],
+    deliverables: [
+      'Curated moodboards & visual narrative presentations',
+      'Custom color stories & tactile material harmonies',
+      'Architectural inspiration guidelines & stylistic guardrails',
+      'Preliminary layout sketches & spatial guidance',
+      'Actionable design consultation roadmap',
+    ],
+    processSteps: [
+      { title: 'In-Depth Creative Briefing', desc: 'Exploring your personal preferences, art inspirations, and emotional expectations for the space.' },
+      { title: 'Mood curation & Material Dialogues', desc: 'Assembling curated imagery, color swatches, and physical material combinations.' },
+      { title: 'Design Advisory Delivery', desc: 'A structured design deck providing a clear blueprint for your interior journey.' },
+    ],
+  },
+  {
+    number: '05',
+    title: '3D Interior Visualisation and Rendering',
+    shortTitle: '3D Visualisation & Rendering',
+    description:
+      'Photorealistic 3D interior renders and CGI for private clients, architectural studios, and design firms — helping visualize proportions, lighting, and materiality with absolute fidelity before execution begins.',
+    shortDescription:
+      'High-fidelity 3D visualisations for homeowners, design firms, and businesses.',
+    longDescription:
+      'Our high-calibre 3D visualisation studio translates 2D drawings, CAD layouts, and conceptual sketches into hyper-realistic CGI representations. We accurately simulate physical lighting behavior, diurnal sunlight conditions, and authentic surface textures with meticulous accuracy.',
+    idealFor:
+      'Private homeowners, architecture studios, interior design firms, real estate developers, and custom furniture makers.',
+    image: '/images/hero-living-room-exact.jpg',
+    insetDetail: '/images/project-office.jpg',
+    slug: '3d-interior-visualisation-rendering',
+    featured: true,
+    forFirms: true,
+    scope: ['3D Visualisation for Design Firms', 'Photorealistic Lighting Simulations', 'Material & Texture Studies', '360° Concept Previews'],
+    deliverables: [
+      'Ultra high-resolution photorealistic 3D interior renderings',
+      'Daylight & atmospheric evening illumination simulations',
+      'Texture & material sample mapping with physical fidelity',
+      '360° panoramic views & virtual walkthrough previews',
+      'B2B rendering support for architectural pitches & presentations',
+    ],
+    processSteps: [
+      { title: 'CAD & Specification Intake', desc: 'Importing architectural plans, elevations, material references, and lighting requirements.' },
+      { title: '3D Geometry & Camera Setup', desc: 'Modeling architectural details, bespoke joinery, and setting high-impact camera angles.' },
+      { title: 'Material Texturing & Raytraced Lighting', desc: 'Applying real-world shader textures and physical raytraced global illumination.' },
+      { title: 'High-Res Production & Client Delivery', desc: 'Final render polish, color calibration, and delivery in 4K resolution.' },
+    ],
+  },
+  {
+    number: '06',
+    title: 'Furniture Design and Custom Furniture Detailing',
+    shortTitle: 'Custom Furniture Detailing',
+    description:
+      'Custom furniture design crafted to exact spatial proportions. From sculptural stone tables to custom fluted headboards, bespoke cabinetry, and tailored upholstery detailed with precision millwork drawings.',
+    shortDescription:
+      'Bespoke handcrafted furniture and architectural joinery detailing.',
+    longDescription:
+      'Mass-manufactured furniture rarely fits bespoke room proportions perfectly. Quintessence Atelier designs individual furniture pieces and built-in architectural joinery tailored to the millimeter — from fluted headboards and sculptural stone coffee tables to walk-in dressing suites.',
+    idealFor:
+      'Clients requiring bespoke, sculptural furniture pieces precisely fitted to room proportions where off-the-shelf items fall short.',
+    image: '/images/detail-travertine-table.jpg',
+    insetDetail: '/images/service-interior-design.jpg',
+    slug: 'furniture-design-custom-detailing',
+    featured: true,
+    scope: ['Custom Joinery & Millwork', 'Sculptural Tables & Seating', 'Fluted & Acoustic Detailing', 'Bespoke Hardware'],
+    deliverables: [
+      'Detailed 2D CAD fabrication & joinery section drawings',
+      'Material & hardware specifications (timbers, stone, metals)',
+      'Ergonomic profiling & cushion density recommendations',
+      'Custom joinery integration with room architecture',
+      'Vendor coordination with skilled carpenters & stonemasons',
+    ],
+    processSteps: [
+      { title: 'Proportion & Ergonomic Study', desc: 'Determining exact scale, height, and visual weight suited to the surrounding space.' },
+      { title: 'Material & Joinery Section Detailing', desc: 'Drafting internal joinery, drawer slides, shadowlines, and stone bevel profiles.' },
+      { title: 'Workshop Prototyping & Inspection', desc: 'Reviewing physical wood grain, stone slabs, and finish samples before final build.' },
+    ],
+  },
+  {
+    number: '07',
+    title: 'Ceiling, Lighting and False Ceiling Design',
+    shortTitle: 'Ceiling & Lighting Design',
+    description:
+      'Integrated architectural lighting schemes, cove detailing, and false ceiling profiles that sculpt ambient, task, and accent lighting for balanced warmth and spatial depth.',
+    shortDescription:
+      'Atmospheric illumination layers and sculptural ceiling architecture.',
+    longDescription:
+      'Lighting transforms emotional response to a space. We design holistic, multi-tiered illumination schemes that orchestrate ambient ceiling coves, functional task lights, and sculptural focal luminaires into a harmonious symphony of warm light.',
+    idealFor:
+      'Spaces seeking balanced, glare-free illumination, atmospheric depth, and sculptural ceiling geometry.',
+    image: '/images/project-dining.jpg',
+    insetDetail: '/images/hero-living-room.jpg',
+    slug: 'ceiling-lighting-false-ceiling-design',
+    featured: false,
+    scope: ['Layered Lighting Plans', 'False Ceiling Profiles', 'Cove & Ambient Detailing', 'Fixture Selection'],
+    deliverables: [
+      'Architectural false ceiling profiles & drop sections',
+      'Cove, magnetic track, and recessed fixture layout drawings',
+      'Circuits, dimming zones & lighting control schematics',
+      'Lux level calculation & color temperature (Kelvin) planning',
+      'Curated decorative chandelier & pendant fixture selections',
+    ],
+    processSteps: [
+      { title: 'Natural Daylight & Volume Assessment', desc: 'Mapping sun trajectories and identifying natural architectural illumination zones.' },
+      { title: 'Ceiling Geometry & Section Drafting', desc: 'Designing stepped coves, flush recesses, and concealed LED channel profiles.' },
+      { title: 'Fixture Scheduling & Switch Coordination', desc: 'Specifying beam angles, color rendering indexes (CRI 90+), and switching circuits.' },
+    ],
+  },
+  {
+    number: '08',
+    title: 'Material, Finish and Colour Selection',
+    shortTitle: 'Material & Colour Selection',
+    description:
+      'Curated palettes of natural stone, honest timber, woven textiles, and refined paints that celebrate tactile authenticity and age gracefully over time.',
+    shortDescription:
+      'Curated palettes of natural stones, honest timbers, and tactile textiles.',
+    longDescription:
+      'Every material has a voice. Our curated tactile approach unites natural stones, honest timbers, hand-applied lime plasters, woven linens, and nuanced paint shades that develop richer character with the passage of time.',
+    idealFor:
+      'Homeowners and firms looking for harmonious palettes that age gracefully with authentic patinas rather than superficial trends.',
+    image: '/images/service-material-palette.jpg',
+    insetDetail: '/images/studio-about.jpg',
+    slug: 'material-finish-colour-selection',
+    featured: false,
+    scope: ['Stone & Marble Specifications', 'Timber Finishes & Veneers', 'Textile & Drapery Palettes', 'Curated Wall Finishes'],
+    deliverables: [
+      'Physical sample boards (stones, woods, textiles, metals)',
+      'Full finish schedule with manufacturer & supplier codes',
+      'Harmonious paint palettes & surface treatment specifications',
+      'Maintenance, durability & sealing advisory',
+      'Texture contrast mapping for balanced visual warmth',
+    ],
+    processSteps: [
+      { title: 'Sensory Curation & Testing', desc: 'Selecting physical swatches under varied daylight conditions to ensure color harmony.' },
+      { title: 'Performance & Longevity Evaluation', desc: 'Verifying porosity, stain resistance, and durability tailored to specific usage.' },
+      { title: 'Comprehensive Procurement Schedule', desc: 'Compiling supplier contact details, square footage quantities, and code specifications.' },
+    ],
+  },
+  {
+    number: '09',
+    title: 'Detailed Working Drawings and Design Documentation',
+    shortTitle: 'Working Drawings & Documentation',
+    description:
+      'Comprehensive architectural drawing sets including electrical layouts, plumbing schematics, joinery sections, floor tiling patterns, and complete technical specifications for seamless site execution.',
+    shortDescription:
+      'Precise technical drafting, joinery sections, and contractor documentation.',
+    longDescription:
+      'Design beauty is only realized when backed by rigorous technical documentation. Our comprehensive architectural drawing sets eliminate ambiguity on-site, reduce costly contractor errors, and ensure exact alignment with design specifications.',
+    idealFor:
+      'Contractors, civil teams, and project managers who require millimeter-accurate technical documentation for flawless construction.',
+    image: '/images/process-approach-desk.jpg',
+    insetDetail: '/images/process-step-2-new.jpg',
+    slug: 'detailed-working-drawings-documentation',
+    featured: false,
+    scope: ['Electrical & Lighting Layouts', 'Plumbing & Sanitation Drawings', 'Detailed Millwork Sections', 'Site Construction Sets'],
+    deliverables: [
+      'Civil partition, demolition & wall construction plans',
+      'Comprehensive electrical, power, and switch layout drawings',
+      'Plumbing & sanitary fixture plumbing schematics',
+      'Flooring pattern layouts & tile cutting schedules',
+      'Detailed joinery, wardrobe, and kitchen fabrication drawings',
+    ],
+    processSteps: [
+      { title: 'On-Site Verification & Benchmark Levels', desc: 'Confirming site levels, plumbing shaft entries, and structural parameters.' },
+      { title: 'Multidisciplinary CAD Drafting', desc: 'Producing detailed 2D architectural drawings coordinated across electrical, plumbing, and joinery.' },
+      { title: 'Good-For-Construction (GFC) Release', desc: 'Issuing complete indexed drawing binders to on-site project managers and contractors.' },
+    ],
+  },
+  {
+    number: '10',
+    title: 'Interior Styling and Design Coordination',
+    shortTitle: 'Interior Styling & Coordination',
+    description:
+      'The finishing artistic layer — sourcing art pieces, curated accessories, soft furnishings, and botanical accents, paired with on-site design coordination to ensure flawless aesthetic harmony.',
+    shortDescription:
+      'Final layer styling, artwork curation, and on-site coordination.',
+    longDescription:
+      'The final layer is what transforms an interior from an architectural shell into a warm, soul-stirring home. We curate art pieces, bespoke vessels, books, soft throws, and botanical elements, accompanied by hands-on on-site coordination to polish every vignette.',
+    idealFor:
+      'Completed builds needing the final layer of soul, artwork curation, tactile accessories, and site oversight.',
+    image: '/images/project-kitchen.jpg',
+    insetDetail: '/images/project-bathroom.jpg',
+    slug: 'interior-styling-design-coordination',
+    featured: false,
+    scope: ['Art & Decor Sourcing', 'Soft Furnishing Coordination', 'Object & Artifact Placement', 'Site Design Oversight'],
+    deliverables: [
+      'Curated art, photography & sculpture sourcing',
+      'Soft furnishing curation (cushions, throws, custom linens)',
+      'Artisan ceramic, glass & decorative object placement',
+      'Botanical styling & indoor plant vessel coordination',
+      'On-site styling and handover photographic staging',
+    ],
+    processSteps: [
+      { title: 'Styling Vision & Sourcing Strategy', desc: 'Curating artifacts, art galleries, and bespoke craft studios that fit the project spirit.' },
+      { title: 'Accessory & Textile Procurement', desc: 'Hand-selecting rugs, cushions, coffee table books, tableware, and lighting accents.' },
+      { title: 'On-Site Vignette Dressing', desc: 'Direct placement, composition styling, and finishing touches for handover.' },
+    ],
+  },
+];
+
+// Curated featured services for homepage accordion display (5 primary practices)
+export const featuredServices: Service[] = services.filter((s) => s.featured);
+
+// ─────────────────────────────────────────────────────────────
 // Portfolio Projects
-// NOTE: These are placeholder projects using generated imagery.
-// Replace with actual client project data before launch.
+// Labeled appropriately as completed, ongoing, or visualisations.
 // ─────────────────────────────────────────────────────────────
 export const projects: Project[] = [
   {
@@ -72,6 +437,7 @@ export const projects: Project[] = [
     title: 'Serene Living Room',
     category: 'Residential',
     status: 'completed',
+    statusLabel: 'Completed Project',
     coverImage: '/images/hero-living-room-exact.jpg',
     coverAlt: 'Spacious living room with travertine fireplace, built-in shelving, travertine coffee table, and bouclé furnishings',
     gallery: [
@@ -98,6 +464,7 @@ export const projects: Project[] = [
     title: 'Contemporary Bedroom Suite',
     category: 'Residential',
     status: 'completed',
+    statusLabel: 'Completed Project',
     coverImage: '/images/project-bedroom.jpg',
     coverAlt: 'Modern bedroom with fluted wood headboard, neutral linens, and contemporary artwork',
     gallery: [
@@ -115,9 +482,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'artisan-kitchen',
-    title: 'Artisan Kitchen',
+    title: 'Artisan Kitchen & Dining',
     category: 'Residential',
     status: 'completed',
+    statusLabel: 'Completed Project',
     coverImage: '/images/project-kitchen.jpg',
     coverAlt: 'Kitchen with marble island, walnut cabinetry, and brass pendant lights',
     gallery: [
@@ -135,9 +503,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'intimate-dining-room',
-    title: 'Intimate Dining Room',
+    title: 'Intimate Dining Sanctuary',
     category: 'Residential',
     status: 'completed',
+    statusLabel: 'Completed Project',
     coverImage: '/images/project-dining.jpg',
     coverAlt: 'Dining room with statement chandelier, upholstered chairs, and evening ambiance',
     gallery: [
@@ -155,9 +524,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'home-office-retreat',
-    title: 'Home Office Retreat',
-    category: 'Residential',
+    title: 'Home Office & Study Retreat',
+    category: '3D Visualisation',
     status: 'ongoing',
+    statusLabel: 'In Progress / 3D Concept',
     coverImage: '/images/project-office.jpg',
     coverAlt: 'Home office with built-in shelving, natural wood desk, and garden views',
     gallery: [
@@ -168,14 +538,15 @@ export const projects: Project[] = [
     ],
     description:
       'A dedicated workspace that brings together functional design and domestic warmth, with built-in joinery and views to the garden.',
-    featured: false,
+    featured: true,
     displayOrder: 5,
   },
   {
     slug: 'spa-bathroom',
-    title: 'Spa Bathroom',
+    title: 'Natural Stone Spa Bathroom',
     category: 'Residential',
-    status: 'completed',
+    status: 'ongoing',
+    statusLabel: 'Ongoing Project',
     coverImage: '/images/project-bathroom.jpg',
     coverAlt: 'Spa-like bathroom with freestanding tub, natural stone, and lush garden view',
     gallery: [
@@ -191,9 +562,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'boutique-retail-space',
-    title: 'Boutique Retail Space',
+    title: 'Boutique Retail Flagship',
     category: 'Commercial',
     status: 'completed',
+    statusLabel: 'Completed Project',
     coverImage: '/images/project-commercial.jpg',
     coverAlt: 'Upscale boutique interior with marble floors, brass shelving, and curated displays',
     gallery: [
@@ -207,70 +579,7 @@ export const projects: Project[] = [
     subtitle: 'Sculptural arches. Warm terrazzo. Immersive retail.',
     detailImage: '/images/project-commercial.jpg',
     featured: true,
-    displayOrder: 5,
-  },
-];
-
-// ─────────────────────────────────────────────────────────────
-// Services
-// NOTE: These are proposed service categories pending client
-// confirmation. Update descriptions before launch.
-// ─────────────────────────────────────────────────────────────
-export const services: Service[] = [
-  {
-    number: '01',
-    title: 'Interior Design',
-    description:
-      'Complete interior design solutions from concept to completion — spatial planning, material selection, custom furnishings, and art curation brought together with a cohesive design vision.',
-    shortDescription:
-      'A cohesive vision, down to the details.',
-    image: '/images/service-interior-design.jpg',
-    insetDetail: '/images/service-material-palette.jpg',
-    slug: 'interior-design',
-  },
-  {
-    number: '02',
-    title: 'Space Planning',
-    description:
-      'Strategic spatial analysis and layout design that maximises flow, function, and natural light while honouring the architectural character of each space.',
-    shortDescription:
-      'Strategic spatial flow, layout optimization, and architectural harmony.',
-    image: '/images/service-space-planning.jpg',
-    insetDetail: '/images/detail-travertine-table.jpg',
-    slug: 'space-planning',
-  },
-  {
-    number: '03',
-    title: 'Residential Interiors',
-    description:
-      'Bespoke residential design tailored to the rhythms of daily life — creating homes that feel considered, comfortable, and unmistakably personal.',
-    shortDescription:
-      'Bespoke living environments tailored to personal daily rhythms and refined comfort.',
-    image: '/images/project-bedroom.jpg',
-    insetDetail: '/images/service-material-palette.jpg',
-    slug: 'residential-interiors',
-  },
-  {
-    number: '04',
-    title: 'Commercial Interiors',
-    description:
-      'Thoughtful commercial environments that strengthen brand identity and enhance the experience for both clients and teams within the space.',
-    shortDescription:
-      'Immersive commercial venues and boutique retail spaces that elevate presence.',
-    image: '/images/project-commercial.jpg',
-    insetDetail: '/images/project-dining.jpg',
-    slug: 'commercial-interiors',
-  },
-  {
-    number: '05',
-    title: 'Design Consultation',
-    description:
-      'Expert guidance on materials, colour, layout, and styling — ideal for those seeking professional direction on specific aspects of their project.',
-    shortDescription:
-      'Expert guidance on material palettes, architectural joinery, and lighting schemes.',
-    image: '/images/service-material-palette.jpg',
-    insetDetail: '/images/service-material-palette.jpg',
-    slug: 'design-consultation',
+    displayOrder: 7,
   },
 ];
 
@@ -286,29 +595,29 @@ export const processSteps: ProcessStep[] = [
   {
     number: '01',
     title: 'Discover',
-    description: 'We begin by listening — understanding your lifestyle, aspirations, and the unique character of your space.',
-    shortDescription: 'Your lifestyle, aspirations and space.',
+    description: 'We begin by listening — understanding your lifestyle, aspirations, functional requirements, and the unique architectural character of your space.',
+    shortDescription: 'Your lifestyle, aspirations, and spatial brief.',
     image: '/images/process-step-1-new.jpg',
   },
   {
     number: '02',
     title: 'Define',
-    description: 'Together, we shape a clear design direction — refining the brief, establishing priorities, and setting the creative framework.',
-    shortDescription: 'The brief, priorities and creative direction.',
+    description: 'Together, we shape a clear creative direction — establishing spatial priorities, functional zoning, mood palettes, and project milestones.',
+    shortDescription: 'The brief, priorities, and creative direction.',
     image: '/images/process-step-2-new.jpg',
   },
   {
     number: '03',
-    title: 'Design',
-    description: 'Our team develops detailed design concepts — spatial layouts, material palettes, lighting schemes, and bespoke furnishing proposals.',
-    shortDescription: 'Layouts, materials and lighting.',
+    title: 'Design & Visualise',
+    description: 'We develop detailed design concepts — spatial layouts, photorealistic 3D visualisations, material selections, and custom furniture detailing.',
+    shortDescription: 'Layouts, 3D renders, materials, and lighting.',
     image: '/images/process-step-3-new.jpg',
   },
   {
     number: '04',
-    title: 'Refine',
-    description: 'Every detail is reviewed and perfected — from joinery profiles to textile selections — ensuring the final space feels precisely right.',
-    shortDescription: 'Every detail, thoughtfully resolved.',
+    title: 'Refine & Document',
+    description: 'Every detail is resolved with precision — from comprehensive working drawings to bespoke joinery specifications and on-site coordination.',
+    shortDescription: 'Detailed drawings, joinery, and site coordination.',
     image: '/images/process-step-4-new.jpg',
   },
 ];
@@ -336,4 +645,16 @@ export function getNextProject(currentSlug: string): Project | undefined {
 // Helper to get all unique categories
 export function getCategories(): string[] {
   return [...new Set(projects.map((p) => p.category))];
+}
+
+// Helper to get a service by slug
+export function getServiceBySlug(slug: string): Service | undefined {
+  return services.find((s) => s.slug === slug);
+}
+
+// Helper to get the next service for navigation
+export function getNextService(currentSlug: string): Service | undefined {
+  const currentIndex = services.findIndex((s) => s.slug === currentSlug);
+  if (currentIndex === -1) return undefined;
+  return services[(currentIndex + 1) % services.length];
 }

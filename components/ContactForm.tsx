@@ -5,11 +5,17 @@ import { motion, AnimatePresence } from "framer-motion";
 import { siteConfig } from "@/lib/data";
 
 const projectTypes = [
-  "Residential Architecture & Interior",
-  "Commercial / Retail Space",
-  "Complete Renovation",
-  "Space Planning & Styling",
-  "Design Consultation",
+  "Residential Interior Design",
+  "Commercial Interior Design",
+  "Space Planning & Layout Design",
+  "Concept Development & Design Consultation",
+  "3D Interior Visualisation & Rendering (Clients & Design Firms)",
+  "Furniture Design & Custom Furniture Detailing",
+  "Ceiling, Lighting & False Ceiling Design",
+  "Material, Finish & Colour Selection",
+  "Detailed Working Drawings & Documentation",
+  "Interior Styling & Design Coordination",
+  "Turnkey Execution & Site Coordination",
 ];
 
 const timelineOptions = [
@@ -114,7 +120,7 @@ export function ContactForm() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs uppercase tracking-widest px-6 py-3 hover:bg-bronze transition-colors"
+                className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs uppercase tracking-widest px-6 py-3 hover:bg-bronze transition-colors rounded-full"
               >
                 Instant WhatsApp Follow-up
                 <span aria-hidden="true">&rarr;</span>
@@ -283,7 +289,7 @@ export function ContactForm() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal text-ivory text-xs uppercase tracking-widest px-8 py-4 hover:bg-bronze transition-colors disabled:opacity-50 cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal text-ivory text-xs uppercase tracking-widest px-8 py-4 hover:bg-bronze transition-colors disabled:opacity-50 cursor-pointer rounded-full"
               >
                 {isSubmitting ? (
                   <>

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { projects, getCategories } from "@/lib/data";
-import { Reveal } from "@/components/Reveal";
-import { SectionLabel } from "@/components/SectionLabel";
+import { PageBanner } from "@/components/PageBanner";
 import { ProjectGrid } from "@/components/ProjectGrid";
 
 export const metadata: Metadata = {
-  title: "Projects",
+  title: "Portfolio & Projects — Quintessence Atelier",
   description:
-    "Explore our portfolio of residential and commercial interior design projects — from contemporary living spaces to boutique retail environments.",
+    "Explore our portfolio of completed residential and commercial interior projects, alongside in-progress 3D visualisations and design proposals by Quintessence Atelier.",
 };
 
 export default function ProjectsPage() {
@@ -18,28 +17,23 @@ export default function ProjectsPage() {
 
   return (
     <>
-      {/* Page Hero */}
-      <section className="pt-32 pb-16 lg:pt-40 lg:pb-24">
-        <div className="container-wide">
-          <Reveal>
-            <SectionLabel>Portfolio</SectionLabel>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h1 className="heading-xl mt-5 max-w-4xl">
-              Spaces that tell a story
-            </h1>
-          </Reveal>
-          <Reveal delay={0.2}>
-            <p className="text-charcoal/60 max-w-xl mt-6 text-lg leading-relaxed">
-              A selection of residential and commercial projects — each one a
-              unique response to the people and places that inspired it.
-            </p>
-          </Reveal>
-        </div>
-      </section>
+      {/* Top Banner Section */}
+      <PageBanner
+        currentPage="Projects"
+        badge="Curated Portfolio & Visualisations"
+        title="Spaces that tell an enduring story"
+        description="A curated selection of private residences, commercial environments, and design concepts — blending thoughtful spatial planning, fine craftsmanship, and photorealistic 3D visualisations."
+        image="/images/project-dining.jpg"
+        imageAlt="Quintessence Atelier interior architecture and dining design"
+        meta={[
+          { label: "Typology", value: "Residential, Commercial & 3D Visualisations" },
+          { label: "Status", value: "Completed & In Progress" },
+          { label: "Philosophy", value: "Spaces. Interiors. Craft." },
+        ]}
+      />
 
       {/* Project Grid with Filtering */}
-      <section className="pb-24 lg:pb-36">
+      <section className="py-16 sm:py-20 lg:py-28 bg-[#FAF8F5]">
         <div className="container-wide">
           <ProjectGrid projects={sorted} categories={categories} />
         </div>

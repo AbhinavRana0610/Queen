@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { projects, siteConfig } from "@/lib/data";
+import { projects, services, siteConfig } from "@/lib/data";
 
 const buildDate = new Date("2026-03-01T00:00:00.000Z");
 
@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/services`,
       lastModified: buildDate,
       changeFrequency: "monthly",
-      priority: 0.8,
+      priority: 0.9,
     },
     {
       url: `${baseUrl}/projects`,
@@ -39,12 +39,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const serviceRoutes: MetadataRoute.Sitemap = services.map((service) => ({
+    url: `${baseUrl}/services/${service.slug}`,
+    lastModified: buildDate,
+    changeFrequency: "monthly",
+    priority: 0.85,
+  }));
+
   const projectRoutes: MetadataRoute.Sitemap = projects.map((project) => ({
     url: `${baseUrl}/projects/${project.slug}`,
     lastModified: buildDate,
     changeFrequency: "monthly",
-    priority: 0.7,
+    priority: 0.75,
   }));
 
-  return [...staticRoutes, ...projectRoutes];
+  return [...staticRoutes, ...serviceRoutes, ...projectRoutes];
 }
