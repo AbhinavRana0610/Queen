@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  devIndicators: false,
+  images: {
+    qualities: [75, 90, 95],
+  },
   turbopack: {
     rules: {
       "*.css": {
