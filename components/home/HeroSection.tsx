@@ -103,13 +103,18 @@ export function HeroSection() {
                 scale: 1.025,
                 transition: { duration: 0.35 },
               }}
-              className="relative w-[320px] md:w-[380px] lg:w-[450px] xl:w-[510px] 2xl:w-[560px] max-w-[45vw] aspect-square cursor-pointer"
+              className="relative w-[310px] sm:w-[350px] md:w-[390px] lg:w-[440px] xl:w-[490px] 2xl:w-[530px] max-w-[45vw] max-h-[54vh] aspect-square cursor-pointer group"
             >
+              {/* Soft Ambient Radial Backlight in #C7B59A */}
               <div
-                className="relative w-full h-full"
+                className="absolute inset-0 rounded-full bg-[radial-gradient(circle,_rgba(199,181,154,0.55)_0%,_rgba(199,181,154,0.25)_50%,_transparent_72%)] blur-xl pointer-events-none transition-all duration-500 group-hover:scale-105"
+              />
+
+              <div
+                className="relative z-10 w-full h-full"
                 style={{
                   filter:
-                    "drop-shadow(0 24px 45px rgba(35, 25, 15, 0.35)) drop-shadow(0 8px 18px rgba(35, 25, 15, 0.2)) drop-shadow(0 0 25px rgba(206, 179, 150, 0.2))",
+                    "drop-shadow(0 20px 38px rgba(199, 181, 154, 0.55)) drop-shadow(0 8px 16px rgba(199, 181, 154, 0.38)) drop-shadow(0 0 24px rgba(199, 181, 154, 0.3))",
                 }}
               >
                 <Image
@@ -118,7 +123,7 @@ export function HeroSection() {
                   fill
                   className="object-contain"
                   priority
-                  sizes="(max-width: 768px) 320px, (max-width: 1024px) 380px, (max-width: 1280px) 450px, (max-width: 1536px) 510px, 560px"
+                  sizes="(max-width: 768px) 310px, (max-width: 1024px) 390px, (max-width: 1280px) 440px, (max-width: 1536px) 490px, 530px"
                 />
               </div>
             </motion.div>
