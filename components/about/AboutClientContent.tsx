@@ -413,6 +413,14 @@ export function AboutClientContent() {
                 <Reveal delay={0.3}>
                   <div className="flex items-center gap-4 flex-wrap">
                     <a
+                      href={siteConfig.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center px-6 py-2.5 border border-charcoal/30 text-charcoal text-xs sm:text-sm tracking-wide font-medium hover:bg-charcoal/5 transition-colors duration-200 rounded-full"
+                    >
+                      Instagram ↗
+                    </a>
+                    <a
                       href={siteConfig.behance}
                       target="_blank"
                       rel="noopener noreferrer"

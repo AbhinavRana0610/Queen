@@ -70,6 +70,8 @@ export const siteConfig = {
   email: 'quintessence.info18@gmail.com',
   behance: 'https://www.behance.net/radhikakushwah',
   behanceDisplay: 'behance.net/radhikakushwah',
+  instagram: 'https://www.instagram.com/quintessence_atelier?vrfl=MXB1dmw1YTAzeHNzeA%3D%3D&utm_source=qr',
+  instagramDisplay: 'instagram.com/quintessence_atelier',
   whatsapp: 'https://wa.me/919654042979',
   address: 'Studio Consultations • Delhi NCR, India (Available by Appointment)',
   /** Set this to the production domain when known */
@@ -82,14 +84,15 @@ export const siteConfig = {
 // Founder & Team Details
 // ─────────────────────────────────────────────────────────────
 export const founder = {
-  name: 'Radhika Kushwah',
+  name: 'Radhika k Rawat',
   role: 'Founder & Principal Designer',
   image: '/founder-img.png',
   profile:
     'Interior Designer and Principal Designer at Quintessence Atelier, with experience in interior design, spatial planning, furniture design and 3D visualisation.',
   bio:
-    'Radhika Kushwah leads Quintessence Atelier with a deep conviction that great design lies in the harmonious balance of aesthetics, function, and fine craft. With specialized expertise spanning spatial planning, custom furniture detailing, and photorealistic 3D visualisation, she works closely with private clients, architectural practices, and design firms to shape enduring, personal spaces.',
+    'Radhika k Rawat leads Quintessence Atelier with a deep conviction that great design lies in the harmonious balance of aesthetics, function, and fine craft. With specialized expertise spanning spatial planning, custom furniture detailing, and photorealistic 3D visualisation, she works closely with private clients, architectural practices, and design firms to shape enduring, personal spaces.',
   behance: 'https://www.behance.net/radhikakushwah',
+  instagram: 'https://www.instagram.com/quintessence_atelier?vrfl=MXB1dmw1YTAzeHNzeA%3D%3D&utm_source=qr',
   studioModel:
     'The studio currently operates with a flexible, project-based approach, collaborating with specialized craftspeople, artisans, and architectural consultants as required for each unique commission.',
 } as const;

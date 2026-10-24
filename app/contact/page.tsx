@@ -9,7 +9,7 @@ import { ContactForm } from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact — Quintessence Atelier",
   description:
-    "Connect with Quintessence Atelier and Founder Radhika Kushwah. Inquire about residential and commercial interior design, space planning, and 3D visualisation collaborations.",
+    "Connect with Quintessence Atelier and Founder Radhika k Rawat. Inquire about residential and commercial interior design, space planning, and 3D visualisation collaborations.",
 };
 
 const studioFAQs = [
@@ -31,7 +31,7 @@ const studioFAQs = [
   {
     question: "How does the initial design consultation work?",
     answer:
-      "Following your enquiry, Founder & Principal Designer Radhika Kushwah and our team will schedule a discovery conversation to review your spatial brief, timeline, and aesthetic goals before presenting a tailored scope proposal.",
+      "Following your enquiry, Founder & Principal Designer Radhika k Rawat and our team will schedule a discovery conversation to review your spatial brief, timeline, and aesthetic goals before presenting a tailored scope proposal.",
   },
 ];
 
@@ -116,6 +116,14 @@ export default function ContactPage() {
                         Online Channels & Portfolio
                       </span>
                       <div className="flex items-center gap-4 flex-wrap">
+                        <a
+                          href={siteConfig.instagram}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-charcoal hover:text-bronze font-medium underline underline-offset-4"
+                        >
+                          Instagram ↗
+                        </a>
                         <a
                           href={siteConfig.behance}
                           target="_blank"
