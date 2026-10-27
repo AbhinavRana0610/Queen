@@ -159,68 +159,37 @@ export function Header() {
                         </Link>
                       </div>
 
-                      {/* Desktop Dropdown Mega-Panel (10 Keywords) */}
+                      {/* Desktop Services Dropdown (Exact match to reference style: clean rounded card, uppercase mono aesthetic) */}
                       <AnimatePresence>
                         {isServicesDropdownOpen && (
                           <motion.div
-                            initial={{ opacity: 0, y: 10, scale: 0.98 }}
+                            initial={{ opacity: 0, y: 8, scale: 0.98 }}
                             animate={{ opacity: 1, y: 0, scale: 1 }}
-                            exit={{ opacity: 0, y: 8, scale: 0.98 }}
-                            transition={{ duration: 0.22, ease: "easeOut" }}
-                            className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[540px] z-50 pointer-events-auto"
+                            exit={{ opacity: 0, y: 6, scale: 0.98 }}
+                            transition={{ duration: 0.18, ease: "easeOut" }}
+                            className="absolute top-full left-0 pt-2 z-50 pointer-events-auto"
                           >
-                            <div className="bg-[#FAF8F5]/98 backdrop-blur-xl border border-beige/90 rounded-[2px] shadow-[0_20px_50px_rgba(41,39,34,0.12)] p-6 text-charcoal">
-                              {/* Header info */}
-                              <div className="flex items-center justify-between pb-3 mb-4 border-b border-beige/70">
-                                <div>
-                                  <span className="text-[10px] uppercase tracking-[0.2em] text-taupe font-medium block">
-                                    Our Practice Disciplines
-                                  </span>
-                                  <span className="font-display text-sm text-charcoal font-medium">
-                                    10 Specialized Services
-                                  </span>
-                                </div>
-                                <Link
-                                  href="/services"
-                                  className="text-xs text-bronze hover:text-charcoal transition-colors underline underline-offset-4 font-normal"
-                                >
-                                  View All Services &rarr;
-                                </Link>
-                              </div>
-
-                              {/* 10 Keywords in 2 balanced columns */}
-                              <div className="grid grid-cols-2 gap-x-5 gap-y-1">
-                                {services.map((service) => (
-                                  <Link
-                                    key={service.slug}
-                                    href={`/services/${service.slug}`}
-                                    className="group flex items-start gap-2.5 p-2 rounded-[2px] hover:bg-white/80 transition-all duration-200"
-                                  >
-                                    <span className="font-mono text-[11px] text-taupe group-hover:text-bronze transition-colors pt-0.5 shrink-0">
-                                      {service.number}
-                                    </span>
-                                    <div>
-                                      <span className="font-display text-[13px] text-charcoal group-hover:text-bronze transition-colors block leading-snug">
-                                        {service.shortTitle}
-                                      </span>
-                                      <span className="text-[10px] text-charcoal/50 group-hover:text-charcoal/70 line-clamp-1">
-                                        {service.shortDescription}
-                                      </span>
-                                    </div>
-                                  </Link>
-                                ))}
-                              </div>
-
-                              {/* Dropdown Footer */}
-                              <div className="mt-4 pt-3 border-t border-beige/70 flex items-center justify-between text-[11px] text-charcoal/60">
-                                <span>Collaborating with private clients & design firms</span>
-                                <Link
-                                  href="/contact"
-                                  className="text-charcoal hover:text-bronze font-medium underline underline-offset-2"
-                                >
-                                  Request Consultation &rarr;
-                                </Link>
-                              </div>
+                            <div className="bg-[#FAF8F5]/98 backdrop-blur-xl border border-beige/90 rounded-2xl shadow-[0_16px_40px_rgba(41,39,34,0.12)] p-3 text-charcoal w-max min-w-[340px] max-w-[420px] max-h-[calc(100vh-100px)] overflow-y-auto overscroll-contain">
+                              <ul className="flex flex-col space-y-1">
+                                {services.map((service) => {
+                                  const isItemActive = pathname === `/services/${service.slug}`;
+                                  return (
+                                    <li key={service.slug}>
+                                      <Link
+                                        href={`/services/${service.slug}`}
+                                        onClick={() => setIsServicesDropdownOpen(false)}
+                                        className={`block py-2 px-3.5 rounded-xl font-display text-[15px] leading-snug tracking-normal transition-all duration-150 ${
+                                          isItemActive
+                                            ? "text-bronze font-medium bg-[#EFE9DF]/80"
+                                            : "text-charcoal/85 hover:text-bronze hover:bg-[#EFE9DF]/60 font-normal"
+                                        }`}
+                                      >
+                                        {service.title}
+                                      </Link>
+                                    </li>
+                                  );
+                                })}
+                              </ul>
                             </div>
                           </motion.div>
                         )}
@@ -333,7 +302,7 @@ export function Header() {
                           </button>
                         </div>
 
-                        {/* Collapsible Mobile Sub-Menu with 10 Keywords */}
+                        {/* Collapsible Mobile Sub-Menu with 14 Keywords */}
                         <AnimatePresence>
                           {isMobileServicesOpen && (
                             <motion.div
@@ -343,23 +312,20 @@ export function Header() {
                               transition={{ duration: 0.3 }}
                               className="overflow-hidden mt-3 pt-2 border-t border-beige/40 text-left"
                             >
-                              <div className="grid grid-cols-1 gap-1 max-h-[38vh] overflow-y-auto pr-1">
+                              <div className="flex flex-col space-y-1 max-h-[46vh] overflow-y-auto pr-1">
                                 {services.map((service) => (
                                   <Link
                                     key={service.slug}
                                     href={`/services/${service.slug}`}
-                                    className="flex items-center justify-between py-1.5 px-3 rounded text-xs text-charcoal/80 hover:text-charcoal hover:bg-beige/40 transition-colors"
+                                    onClick={() => {
+                                      setIsMobileMenuOpen(false);
+                                      setIsMobileServicesOpen(false);
+                                    }}
+                                    className="block py-2 px-3 rounded-lg font-display text-[14.5px] text-charcoal/85 hover:text-bronze hover:bg-beige/40 transition-colors"
                                   >
-                                    <span className="font-display">{service.shortTitle}</span>
-                                    <span className="font-mono text-[10px] text-taupe">{service.number}</span>
+                                    {service.title}
                                   </Link>
                                 ))}
-                                <Link
-                                  href="/services"
-                                  className="block py-2 px-3 text-center text-xs text-bronze font-medium underline underline-offset-4 mt-1"
-                                >
-                                  View All 10 Services &rarr;
-                                </Link>
                               </div>
                             </motion.div>
                           )}

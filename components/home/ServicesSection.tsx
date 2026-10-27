@@ -110,7 +110,7 @@ export function ServicesSection() {
                 href="/services"
                 className="text-xs sm:text-[13px] text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide font-normal"
               >
-                Explore all 10 services &#8599;
+                Explore all 14 services &#8599;
               </Link>
             </div>
           </div>

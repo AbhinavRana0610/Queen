@@ -8,7 +8,7 @@ import { services, siteConfig, studioBeliefs } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Services — Quintessence Atelier",
   description:
-    "Explore our 10 interior design and 3D visualisation services — from residential and commercial interiors to photorealistic rendering for design firms and custom furniture detailing.",
+    "Explore our 14 interior design, architecture, and 3D visualisation services — from residential and commercial interiors to facade designing, turnkey projects, and exterior design.",
 };
 
 export default function ServicesPage() {
@@ -23,9 +23,9 @@ export default function ServicesPage() {
         image="/images/service-material-palette.jpg"
         imageAlt="Interior design materials, stone samples, timber and textiles palette"
         meta={[
-          { label: "Studio Offerings", value: "10 Disciplines" },
+          { label: "Studio Offerings", value: `${services.length} Disciplines` },
           { label: "Visualisation", value: "For Clients & Design Firms" },
-          { label: "Turnkey & Execution", value: "On Scope Discussion" },
+          { label: "Turnkey & Execution", value: "Comprehensive Support" },
         ]}
       />
 

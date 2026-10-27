@@ -7,15 +7,18 @@ import { siteConfig } from "@/lib/data";
 const projectTypes = [
   "Residential Interior Design",
   "Commercial Interior Design",
-  "Space Planning & Layout Design",
-  "Concept Development & Design Consultation",
-  "3D Interior Visualisation & Rendering (Clients & Design Firms)",
-  "Furniture Design & Custom Furniture Detailing",
-  "Ceiling, Lighting & False Ceiling Design",
-  "Material, Finish & Colour Selection",
-  "Detailed Working Drawings & Documentation",
-  "Interior Styling & Design Coordination",
-  "Turnkey Execution & Site Coordination",
+  "Space Planning and Layout Design",
+  "Concept Development and Design Consultation",
+  "3D Interior Visualisation and Rendering",
+  "Furniture Design and Custom Furniture Detailing",
+  "Ceiling, Lighting and False Ceiling Design",
+  "Material, Finish and Colour Selection",
+  "Detailed Working Drawings and Design Documentation",
+  "Interior Styling and Design Coordination",
+  "Interior Execution Support",
+  "Turnkey projects",
+  "Exterior design",
+  "Facade designing",
 ];
 
 const timelineOptions = [

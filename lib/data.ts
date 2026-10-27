@@ -122,7 +122,7 @@ export const services: Service[] = [
   {
     number: '01',
     title: 'Residential Interior Design',
-    shortTitle: 'Residential Interiors',
+    shortTitle: 'Residential Interior Design',
     description:
       'Complete residential interior design solutions tailored to the rhythms of daily living — encompassing spatial planning, material selection, bespoke furnishings, and art curation brought together with a cohesive, enduring design vision.',
     shortDescription:
@@ -154,7 +154,7 @@ export const services: Service[] = [
   {
     number: '02',
     title: 'Commercial Interior Design',
-    shortTitle: 'Commercial Interiors',
+    shortTitle: 'Commercial Interior Design',
     description:
       'Thoughtful commercial environments that strengthen brand identity, elevate customer experience, and enhance day-to-day workplace flow for teams and clients alike.',
     shortDescription:
@@ -186,7 +186,7 @@ export const services: Service[] = [
   {
     number: '03',
     title: 'Space Planning and Layout Design',
-    shortTitle: 'Space Planning & Layout',
+    shortTitle: 'Space Planning and Layout Design',
     description:
       'Strategic spatial analysis, circulation ergonomics, and layout design that maximises flow, functionality, and natural daylight while honouring the architectural character of every room.',
     shortDescription:
@@ -216,7 +216,7 @@ export const services: Service[] = [
   {
     number: '04',
     title: 'Concept Development and Design Consultation',
-    shortTitle: 'Concept & Consultation',
+    shortTitle: 'Concept Development and Design Consultation',
     description:
       'Early-stage creative discovery, mood curation, thematic direction, and design consultation — ideal for clients and developers seeking clear aesthetic clarity and professional direction.',
     shortDescription:
@@ -246,7 +246,7 @@ export const services: Service[] = [
   {
     number: '05',
     title: '3D Interior Visualisation and Rendering',
-    shortTitle: '3D Visualisation & Rendering',
+    shortTitle: '3D Interior Visualisation and Rendering',
     description:
       'Photorealistic 3D interior renders and CGI for private clients, architectural studios, and design firms — helping visualize proportions, lighting, and materiality with absolute fidelity before execution begins.',
     shortDescription:
@@ -278,7 +278,7 @@ export const services: Service[] = [
   {
     number: '06',
     title: 'Furniture Design and Custom Furniture Detailing',
-    shortTitle: 'Custom Furniture Detailing',
+    shortTitle: 'Furniture Design and Custom Furniture Detailing',
     description:
       'Custom furniture design crafted to exact spatial proportions. From sculptural stone tables to custom fluted headboards, bespoke cabinetry, and tailored upholstery detailed with precision millwork drawings.',
     shortDescription:
@@ -308,7 +308,7 @@ export const services: Service[] = [
   {
     number: '07',
     title: 'Ceiling, Lighting and False Ceiling Design',
-    shortTitle: 'Ceiling & Lighting Design',
+    shortTitle: 'Ceiling, Lighting and False Ceiling Design',
     description:
       'Integrated architectural lighting schemes, cove detailing, and false ceiling profiles that sculpt ambient, task, and accent lighting for balanced warmth and spatial depth.',
     shortDescription:
@@ -338,7 +338,7 @@ export const services: Service[] = [
   {
     number: '08',
     title: 'Material, Finish and Colour Selection',
-    shortTitle: 'Material & Colour Selection',
+    shortTitle: 'Material, Finish and Colour Selection',
     description:
       'Curated palettes of natural stone, honest timber, woven textiles, and refined paints that celebrate tactile authenticity and age gracefully over time.',
     shortDescription:
@@ -368,7 +368,7 @@ export const services: Service[] = [
   {
     number: '09',
     title: 'Detailed Working Drawings and Design Documentation',
-    shortTitle: 'Working Drawings & Documentation',
+    shortTitle: 'Detailed Working Drawings and Design Documentation',
     description:
       'Comprehensive architectural drawing sets including electrical layouts, plumbing schematics, joinery sections, floor tiling patterns, and complete technical specifications for seamless site execution.',
     shortDescription:
@@ -398,7 +398,7 @@ export const services: Service[] = [
   {
     number: '10',
     title: 'Interior Styling and Design Coordination',
-    shortTitle: 'Interior Styling & Coordination',
+    shortTitle: 'Interior Styling and Design Coordination',
     description:
       'The finishing artistic layer — sourcing art pieces, curated accessories, soft furnishings, and botanical accents, paired with on-site design coordination to ensure flawless aesthetic harmony.',
     shortDescription:
@@ -423,6 +423,126 @@ export const services: Service[] = [
       { title: 'Styling Vision & Sourcing Strategy', desc: 'Curating artifacts, art galleries, and bespoke craft studios that fit the project spirit.' },
       { title: 'Accessory & Textile Procurement', desc: 'Hand-selecting rugs, cushions, coffee table books, tableware, and lighting accents.' },
       { title: 'On-Site Vignette Dressing', desc: 'Direct placement, composition styling, and finishing touches for handover.' },
+    ],
+  },
+  {
+    number: '11',
+    title: 'Interior Execution Support',
+    shortTitle: 'Interior Execution Support',
+    description:
+      'Rigorous on-site technical supervision and contractor coordination — bridging design drawings and master craftsmen to maintain uncompromising finish quality and schedule integrity.',
+    shortDescription:
+      'On-site technical supervision, vendor alignment, and precision build quality.',
+    longDescription:
+      'Execution is the crucible where design blueprints become reality. Quintessence Atelier provides detailed on-site technical supervision and multi-disciplinary contractor coordination — overseeing structural alignments, millwork fitment, electrical accuracy, and material installations at every milestone.',
+    idealFor:
+      'Homeowners, architectural practices, and design firms requiring hands-on technical site oversight to safeguard design fidelity and eliminate contractor deviations.',
+    image: '/images/process-step-4-new.jpg',
+    insetDetail: '/images/process-approach-desk.jpg',
+    slug: 'interior-execution-support',
+    featured: false,
+    scope: ['Site Quality Audits', 'Contractor Technical Coordination', 'Material Sample Sign-Offs', 'Snagging & Defect Rectification'],
+    deliverables: [
+      'Comprehensive on-site technical inspection visits',
+      'Vendor alignment & drawing discrepancy resolution',
+      'Material benchmark approvals & joinery sample sign-offs',
+      'Construction milestone verification & site progress reports',
+      'Pre-handover snagging punch-lists & defect rectifications',
+    ],
+    processSteps: [
+      { title: 'Kickoff & Contractor Alignment', desc: 'Reviewing working drawings with civil teams and establishing quality benchmarks.' },
+      { title: 'Milestone Inspections', desc: 'Continuous site visits verifying framing, rough-ins, ceiling drops, and millwork fitment.' },
+      { title: 'Snagging & Quality Handover', desc: 'Meticulous punch-list audit ensuring every seam, polish, and detail meets studio standards.' },
+    ],
+  },
+  {
+    number: '12',
+    title: 'Turnkey Projects',
+    shortTitle: 'Turnkey Projects',
+    description:
+      'Single-window turnkey design-and-build solutions from bare shell to final handover — orchestrating spatial architecture, civil works, bespoke millwork, procurement, and styling under unified accountability.',
+    shortDescription:
+      'Complete concept-to-handover design, build, and fit-out management.',
+    longDescription:
+      'Our turnkey service delivers peace of mind through a seamless, single-window execution model. From architectural layouts and structural adjustments to custom furniture fabrication, services engineering, and final artistic staging, we oversee every facet with uncompromising craftsmanship and transparent project control.',
+    idealFor:
+      'Discerning clients and homeowners seeking end-to-end design and build execution without the stress of managing disparate contractors.',
+    image: '/images/hero-living-room.jpg',
+    insetDetail: '/images/detail-travertine-table.jpg',
+    slug: 'turnkey-projects',
+    featured: false,
+    scope: ['Single-Point Accountability', 'Complete Design & Build', 'Procurement & Material Management', 'Ready-to-Live Handover'],
+    deliverables: [
+      'Full architectural, interior design & 3D visualisation set',
+      'Comprehensive civil, MEP, false ceiling & flooring execution',
+      'Custom joinery fabrication, finishes, and stone masonry',
+      'Curated material procurement, hardware, and lighting packages',
+      'Deep cleaning, art placement, and turnkey handover',
+    ],
+    processSteps: [
+      { title: 'Scope & Budget Definition', desc: 'Formulating detailed spatial plans, precise BOQs, and agreed project timelines.' },
+      { title: 'Crafted Execution & Fabrication', desc: 'Directing master craftsmen, stonemasons, and millwork workshops on-site.' },
+      { title: 'Ready-to-Live Handover', desc: 'Final styling, lighting commissioning, and delivering your complete bespoke home.' },
+    ],
+  },
+  {
+    number: '13',
+    title: 'Exterior Design',
+    shortTitle: 'Exterior Design',
+    description:
+      'Cohesive exterior design creating fluid indoor-outdoor harmony — extending architectural elegance across outdoor living pavilions, landscaped courtyards, terraces, and curated exterior lighting.',
+    shortDescription:
+      'Outdoor living spaces, terraces, courtyards, and landscape harmony.',
+    longDescription:
+      'Exterior design is the natural architectural extension of the interior sanctuary. We design outdoor living terraces, entry porticos, landscaped courtyards, and open-air pavilions with weather-resilient natural stone, warm timbers, and architectural illumination that celebrate the surrounding environment.',
+    idealFor:
+      'Luxury villas, farmhouses, residential bungalows, and penthouse terraces seeking refined indoor-outdoor spatial flow.',
+    image: '/images/service-exterior-design.jpg',
+    insetDetail: '/images/cta-architectural.jpg',
+    slug: 'exterior-design',
+    featured: false,
+    scope: ['Terrace & Patio Architecture', 'Courtyard & Entry Design', 'Outdoor Lighting Schemes', 'Weather-Resilient Materiality'],
+    deliverables: [
+      'Outdoor spatial zoning & circulation planning',
+      'Weather-resistant stone, teak, and composite material palettes',
+      'Pergola, canopy, and shaded pavilion architectural designs',
+      'Integrated architectural exterior illumination layouts',
+      'Outdoor furniture, fire feature, and planter curation',
+    ],
+    processSteps: [
+      { title: 'Orientation & Climate Analysis', desc: 'Evaluating sun paths, wind directions, sightlines, and architectural context.' },
+      { title: 'Zoning & 3D Visualisation', desc: 'Modeling outdoor lounging, dining, and courtyard areas in photorealistic 3D.' },
+      { title: 'Material Detailing & Technical Plans', desc: 'Specifying exterior grade stones, drainage slopes, and weatherproof joinery.' },
+    ],
+  },
+  {
+    number: '14',
+    title: 'Facade Designing',
+    shortTitle: 'Facade Designing',
+    description:
+      'Sculptural architectural facade design defining identity and curb appeal — harmonizing fluted stonework, tactile louvers, contemporary fenestration, and integrated evening illumination.',
+    shortDescription:
+      'Architectural building envelopes, sculptural elevations, and exterior cladding.',
+    longDescription:
+      'A facade is a building’s primary architectural expression and emotional statement. We design contemporary, sculptural facades incorporating fluted natural stones, textured lime plasters, bronze metal louvers, and bespoke fenestration that elevate visual presence while optimizing solar shading and thermal performance.',
+    idealFor:
+      'Modern residential villas, boutique commercial headquarters, and architectural renovations seeking an iconic, enduring presence.',
+    image: '/images/service-facade-designing.jpg',
+    insetDetail: '/images/cta-architectural.jpg',
+    slug: 'facade-designing',
+    featured: false,
+    scope: ['Architectural Elevation Design', 'Facade Cladding & Stone Finishes', 'Louver & Shading Systems', 'Facade Accent Illumination'],
+    deliverables: [
+      'Front, side, and rear architectural elevation drawings',
+      'Photorealistic 3D facade CGI renders (day and evening lighting)',
+      'Detailed cladding joinery, fixing details & material schedules',
+      'Fenestration, glazing, and sun-louver dimensional drawings',
+      'Architectural facade lighting integration schematics',
+    ],
+    processSteps: [
+      { title: 'Architectural Massing & Sun Analysis', desc: 'Studying building volume, elevation proportions, and solar exposure.' },
+      { title: 'Concept Facade Direction & 3D CGI', desc: 'Crafting material palettes (travertine, fluted timber, dark bronze) in 3D.' },
+      { title: 'Cladding Sections & Technical Documentation', desc: 'Delivering millimeter-accurate elevation working drawings and fixing details.' },
     ],
   },
 ];
