@@ -45,7 +45,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "02",
     title: "Define",
-    shortDescription: "We define the -ing, road map, creative driver, and core design elements.",
+    shortDescription: "We define the road map, creative driver, and core design elements.",
     image: "/images/process-step-2-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "rotate-[1.5deg]",
