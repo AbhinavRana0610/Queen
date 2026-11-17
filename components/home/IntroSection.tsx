@@ -58,7 +58,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="heading-lg mt-5 mb-6"
             >
-              Design, Right at Home
+              Design, Right At Home
             </motion.h2>
 
             <motion.p
