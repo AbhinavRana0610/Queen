@@ -30,8 +30,8 @@ interface StepConfig {
 const stepsConfig: StepConfig[] = [
   {
     number: "01",
-    title: "Discover",
-    shortDescription: "Your lifestyle, aspirations and space.",
+    title: "Encounter",
+    shortDescription: "We start with your vision, your lifestyle, your practical needs and the personality of your environment.",
     image: "/images/process-step-1-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[3deg]",
@@ -45,7 +45,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "02",
     title: "Define",
-    shortDescription: "The brief, priorities and creative direction.",
+    shortDescription: "We define the -ing, road map, creative driver, and core design elements.",
     image: "/images/process-step-2-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "rotate-[1.5deg]",
@@ -59,7 +59,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "03",
     title: "Design",
-    shortDescription: "Layouts, materials and lighting.",
+    shortDescription: "We create layouts, material boards, lighting concepts and visualisations to help you see the way.",
     image: "/images/process-step-3-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[2deg]",
@@ -73,7 +73,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "04",
     title: "Refine",
-    shortDescription: "Every detail, thoughtfully resolved.",
+    shortDescription: "We examine the specifications, explain design choices, and create the documentation necessary for the defined scope.",
     image: "/images/process-step-4-portrait.jpg",
     photoAspect: "aspect-[3.6/4.1]",
     cardRotation: "rotate-[3deg]",
@@ -326,17 +326,12 @@ export function ProcessSection() {
             <span className="w-8 sm:w-12 h-[1px] bg-taupe/60 inline-block" />
           </div>
 
-          {/* Main Headline */}
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-[3.6rem] xl:text-[4rem] text-charcoal font-normal tracking-tight leading-[1.08] mb-3 sm:mb-4">
-            <span>A thoughtful journey.</span>
+          {/* Main Headline matching Google Doc */}
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-[3.6rem] xl:text-[4rem] text-charcoal font-normal tracking-tight leading-[1.08]">
+            <span>A Thoughtful Journey.</span>
             <br />
-            <span>An extraordinary space.</span>
+            <span>A Unique Space.</span>
           </h2>
-
-          {/* Subheading */}
-          <p className="text-charcoal/75 text-sm sm:text-base md:text-lg leading-relaxed max-w-xl font-normal">
-            From first ideas to final details, shaped around you.
-          </p>
         </div>
 
         {/* Main Undulating 4-Card Timeline Gallery */}
@@ -414,14 +409,9 @@ export function ProcessSection() {
           </motion.div>
         </div>
 
-        {/* Bottom Bar matching target mockup */}
-        <div className="relative z-30 flex items-center justify-between border-t border-beige/70 pt-5 sm:pt-6 mt-6 sm:mt-8 shrink-0 flex-wrap gap-4">
-          {/* Brand Philosophy Left Text */}
-          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-taupe font-medium">
-            Thoughtful at every step
-          </span>
-
-          {/* Right Group: Step Indicator Line with Dots + CTA Button */}
+        {/* Bottom Bar matching Google Doc */}
+        <div className="relative z-30 flex items-center justify-end border-t border-beige/70 pt-5 sm:pt-6 mt-6 sm:mt-8 shrink-0 flex-wrap gap-4">
+          {/* Group: Step Indicator Line with Dots + CTA Button */}
           <div className="flex items-center gap-6 sm:gap-8">
             {/* 4-Step Progress Indicator Dots */}
             <div className="flex items-center">
@@ -453,8 +443,7 @@ export function ProcessSection() {
               href="/contact"
               className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-5 sm:px-6 py-2.5 sm:py-3 hover:bg-bronze transition-colors duration-200 rounded-full"
             >
-              Begin your project
-              <span aria-hidden="true">&#8599;</span>
+              Start Project
             </Link>
           </div>
         </div>

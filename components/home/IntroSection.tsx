@@ -58,9 +58,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="heading-lg mt-5 mb-6"
             >
-              Where intention
-              <br />
-              meets artistry
+              Design, Right at Home
             </motion.h2>
 
             <motion.p
@@ -70,11 +68,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-charcoal/70 leading-relaxed mb-4 text-base lg:text-[17px]"
             >
-              Quintessence Atelier is an interior design studio devoted to
-              creating spaces that feel both considered and alive. We believe
-              that thoughtful design begins with deep listening — understanding
-              how a space will be inhabited, what memories it should hold,
-              and how light and material can shape everyday experience.
+              Great interiors start from knowing who you are and what you want to do. Quintessence Atelier: we assess how space, light, texture, scale and balance can be combined to craft the experience you seek.
             </motion.p>
 
             <motion.p
@@ -84,9 +78,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="text-charcoal/70 leading-relaxed mb-8 text-base lg:text-[17px]"
             >
-              Every project is an opportunity to balance beauty with purpose,
-              crafting environments that are as functional as they are
-              inspiring.
+              Our method combines sophisticated visuals with practical utility so that every project has a unique character to it.
             </motion.p>
 
             <motion.div
@@ -99,7 +91,7 @@ export function IntroSection() {
                 href="/about"
                 className="inline-flex items-center gap-2 text-sm tracking-wide text-charcoal link-underline group font-medium"
               >
-                Learn about our studio
+                Discover Our Studio
                 <svg
                   className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"
                   fill="none"

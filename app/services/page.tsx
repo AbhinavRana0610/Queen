@@ -74,7 +74,7 @@ export default function ServicesPage() {
                       <div className="relative aspect-[4/3] rounded-[1px] overflow-hidden bg-[#EAE5DC] group">
                         <Image
                           src={service.image || "/images/hero-living-room.jpg"}
-                          alt={`${service.title} — Quintessence Atelier`}
+                          alt={`${service.primaryKeyword || service.title} — Quintessence Atelier`}
                           fill
                           className="object-cover transition-transform duration-700 group-hover:scale-105"
                           sizes="(max-width: 1024px) 100vw, 50vw"
@@ -112,10 +112,18 @@ export default function ServicesPage() {
                           href={`/services/${service.slug}`}
                           className="group-hover/title:text-bronze transition-colors block"
                         >
-                          <h3 className="font-display text-2xl sm:text-3xl text-charcoal hover:text-bronze transition-colors font-normal tracking-tight mb-4">
-                            {service.title}
+                          <h3 className="font-display text-2xl sm:text-3xl text-charcoal hover:text-bronze transition-colors font-normal tracking-tight mb-2">
+                            {service.primaryKeyword || service.title}
                           </h3>
                         </Link>
+
+                        {service.isPair && service.supportingKeyword && (
+                          <div className="mb-3 inline-flex items-center gap-2 px-2.5 py-1 rounded bg-[#F4EFEA] border border-beige/80 text-[11px] font-mono text-charcoal/80">
+                            <span className="w-1.5 h-1.5 rounded-full bg-bronze" />
+                            <span className="text-taupe uppercase text-[9.5px] tracking-wider font-sans font-medium">Supporting:</span>
+                            <span className="font-medium text-charcoal">{service.supportingKeyword}</span>
+                          </div>
+                        )}
 
                         <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed mb-6 font-normal">
                           {service.description}
@@ -151,14 +159,14 @@ export default function ServicesPage() {
                           <span className="ml-1.5" aria-hidden="true">&rarr;</span>
                         </Link>
                         <Link
-                          href={`/contact?service=${encodeURIComponent(service.title)}`}
+                          href={`/contact?service=${encodeURIComponent(service.primaryKeyword || service.title)}`}
                           className="inline-flex items-center justify-center px-5 py-2.5 border border-charcoal/30 text-charcoal text-xs sm:text-sm tracking-wide font-medium hover:bg-charcoal/5 transition-colors duration-200 rounded-full"
                         >
                           Enquire
                         </Link>
                         <a
                           href={`https://wa.me/${siteConfig.phoneRaw}?text=${encodeURIComponent(
-                            `Hello Quintessence Atelier, I would like to inquire about your "${service.title}" service.`
+                            `Hello Quintessence Atelier, I would like to inquire about your "${service.primaryKeyword || service.title}" service.`
                           )}`}
                           target="_blank"
                           rel="noopener noreferrer"

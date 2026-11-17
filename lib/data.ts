@@ -41,6 +41,9 @@ export interface Service {
   number: string;
   title: string;
   shortTitle: string;
+  primaryKeyword?: string;
+  supportingKeyword?: string;
+  isPair?: boolean;
   description: string;
   shortDescription?: string;
   longDescription?: string;
@@ -123,10 +126,13 @@ export const services: Service[] = [
     number: '01',
     title: 'Residential Interior Design',
     shortTitle: 'Residential Interior Design',
+    primaryKeyword: 'Residential Interior Designer',
+    supportingKeyword: 'Bespoke Living Environments & Private Residence Architecture',
+    isPair: false,
     description:
       'Complete residential interior design solutions tailored to the rhythms of daily living — encompassing spatial planning, material selection, bespoke furnishings, and art curation brought together with a cohesive, enduring design vision.',
     shortDescription:
-      'Bespoke living environments tailored to personal daily rhythms and refined comfort.',
+      'Personalised interiors shaped around individual lifestyles, comfort, and everyday routines.',
     longDescription:
       'Our residential practice is rooted in creating deeply personal sanctuaries that celebrate the harmony between architectural proportion and tactile material warmth. Every residence is tailored around your daily routines, natural daylight trajectories, and intimate moments of gathering.',
     idealFor:
@@ -155,10 +161,13 @@ export const services: Service[] = [
     number: '02',
     title: 'Commercial Interior Design',
     shortTitle: 'Commercial Interior Design',
+    primaryKeyword: 'Commercial Interior Designers',
+    supportingKeyword: 'Boutique Workspaces & Brand-Aligned Commercial Venues',
+    isPair: false,
     description:
       'Thoughtful commercial environments that strengthen brand identity, elevate customer experience, and enhance day-to-day workplace flow for teams and clients alike.',
     shortDescription:
-      'Immersive commercial venues and boutique spaces that elevate presence and purpose.',
+      "Purposeful commercial environments that express a brand's character and support the people who use them.",
     longDescription:
       'Commercial spaces must seamlessly embody brand identity while establishing fluid functional flow for customers, guests, and operational teams. We design immersive environments that leave an unforgettable first impression and foster meaningful human interaction.',
     idealFor:
@@ -187,10 +196,13 @@ export const services: Service[] = [
     number: '03',
     title: 'Space Planning and Layout Design',
     shortTitle: 'Space Planning and Layout Design',
+    primaryKeyword: 'Space Planning Services',
+    supportingKeyword: 'Space Layout Design Services',
+    isPair: true,
     description:
       'Strategic spatial analysis, circulation ergonomics, and layout design that maximises flow, functionality, and natural daylight while honouring the architectural character of every room.',
     shortDescription:
-      'Strategic spatial flow, layout optimization, and architectural harmony.',
+      'Thoughtful layouts that consider movement, functionality, proportion, and available space.',
     longDescription:
       'Space planning is the architectural foundation of exceptional interior design. We analyze structural boundaries, daylight angles, sightlines, and human movement to establish layouts that maximize spatial breathing room and intuitive functionality.',
     idealFor:
@@ -217,6 +229,9 @@ export const services: Service[] = [
     number: '04',
     title: 'Concept Development and Design Consultation',
     shortTitle: 'Concept Development and Design Consultation',
+    primaryKeyword: 'Concept Design Consultation',
+    supportingKeyword: 'Concept Development Services',
+    isPair: true,
     description:
       'Early-stage creative discovery, mood curation, thematic direction, and design consultation — ideal for clients and developers seeking clear aesthetic clarity and professional direction.',
     shortDescription:
@@ -247,10 +262,13 @@ export const services: Service[] = [
     number: '05',
     title: '3D Interior Visualisation and Rendering',
     shortTitle: '3D Interior Visualisation and Rendering',
+    primaryKeyword: '3D Interior Visualization Services',
+    supportingKeyword: '3D Interior Rendering Services',
+    isPair: true,
     description:
       'Photorealistic 3D interior renders and CGI for private clients, architectural studios, and design firms — helping visualize proportions, lighting, and materiality with absolute fidelity before execution begins.',
     shortDescription:
-      'High-fidelity 3D visualisations for homeowners, design firms, and businesses.',
+      'Visual representations that communicate the relationship between space, materials, furniture, and lighting.',
     longDescription:
       'Our high-calibre 3D visualisation studio translates 2D drawings, CAD layouts, and conceptual sketches into hyper-realistic CGI representations. We accurately simulate physical lighting behavior, diurnal sunlight conditions, and authentic surface textures with meticulous accuracy.',
     idealFor:
@@ -279,10 +297,13 @@ export const services: Service[] = [
     number: '06',
     title: 'Furniture Design and Custom Furniture Detailing',
     shortTitle: 'Furniture Design and Custom Furniture Detailing',
+    primaryKeyword: 'Furniture Detailing Services',
+    supportingKeyword: 'Custom Furniture Designer',
+    isPair: true,
     description:
       'Custom furniture design crafted to exact spatial proportions. From sculptural stone tables to custom fluted headboards, bespoke cabinetry, and tailored upholstery detailed with precision millwork drawings.',
     shortDescription:
-      'Bespoke handcrafted furniture and architectural joinery detailing.',
+      'Furniture concepts and built-in elements developed in response to the proportions and character of an interior.',
     longDescription:
       'Mass-manufactured furniture rarely fits bespoke room proportions perfectly. Quintessence Atelier designs individual furniture pieces and built-in architectural joinery tailored to the millimeter — from fluted headboards and sculptural stone coffee tables to walk-in dressing suites.',
     idealFor:
@@ -309,6 +330,9 @@ export const services: Service[] = [
     number: '07',
     title: 'Ceiling, Lighting and False Ceiling Design',
     shortTitle: 'Ceiling, Lighting and False Ceiling Design',
+    primaryKeyword: 'Modern False Ceiling Design Services',
+    supportingKeyword: 'Ceiling and Lighting Designer',
+    isPair: true,
     description:
       'Integrated architectural lighting schemes, cove detailing, and false ceiling profiles that sculpt ambient, task, and accent lighting for balanced warmth and spatial depth.',
     shortDescription:
@@ -339,6 +363,9 @@ export const services: Service[] = [
     number: '08',
     title: 'Material, Finish and Colour Selection',
     shortTitle: 'Material, Finish and Colour Selection',
+    primaryKeyword: 'Interior Colour and Material Consultation',
+    supportingKeyword: 'Interior Design Documentation Services',
+    isPair: true,
     description:
       'Curated palettes of natural stone, honest timber, woven textiles, and refined paints that celebrate tactile authenticity and age gracefully over time.',
     shortDescription:
@@ -369,6 +396,9 @@ export const services: Service[] = [
     number: '09',
     title: 'Detailed Working Drawings and Design Documentation',
     shortTitle: 'Detailed Working Drawings and Design Documentation',
+    primaryKeyword: 'Interior Design Documentation Services',
+    supportingKeyword: 'Detailed Working Drawings and Technical Construction Blueprints',
+    isPair: false,
     description:
       'Comprehensive architectural drawing sets including electrical layouts, plumbing schematics, joinery sections, floor tiling patterns, and complete technical specifications for seamless site execution.',
     shortDescription:
@@ -399,6 +429,9 @@ export const services: Service[] = [
     number: '10',
     title: 'Interior Styling and Design Coordination',
     shortTitle: 'Interior Styling and Design Coordination',
+    primaryKeyword: 'Interior Styling Services',
+    supportingKeyword: 'Design Coordination & Art Curation',
+    isPair: false,
     description:
       'The finishing artistic layer — sourcing art pieces, curated accessories, soft furnishings, and botanical accents, paired with on-site design coordination to ensure flawless aesthetic harmony.',
     shortDescription:
@@ -429,6 +462,9 @@ export const services: Service[] = [
     number: '11',
     title: 'Interior Execution Support',
     shortTitle: 'Interior Execution Support',
+    primaryKeyword: 'Interior Execution Support',
+    supportingKeyword: 'On-Site Technical Supervision & Contractor Alignment',
+    isPair: false,
     description:
       'Rigorous on-site technical supervision and contractor coordination — bridging design drawings and master craftsmen to maintain uncompromising finish quality and schedule integrity.',
     shortDescription:
@@ -459,6 +495,9 @@ export const services: Service[] = [
     number: '12',
     title: 'Turnkey Projects',
     shortTitle: 'Turnkey Projects',
+    primaryKeyword: 'Turnkey Project Contractors',
+    supportingKeyword: 'Comprehensive Concept-to-Handover Design & Build Management',
+    isPair: false,
     description:
       'Single-window turnkey design-and-build solutions from bare shell to final handover — orchestrating spatial architecture, civil works, bespoke millwork, procurement, and styling under unified accountability.',
     shortDescription:
@@ -489,6 +528,9 @@ export const services: Service[] = [
     number: '13',
     title: 'Exterior Design',
     shortTitle: 'Exterior Design',
+    primaryKeyword: 'Exterior Design Services',
+    supportingKeyword: 'Outdoor Living Spaces, Terraces & Landscape Harmony',
+    isPair: false,
     description:
       'Cohesive exterior design creating fluid indoor-outdoor harmony — extending architectural elegance across outdoor living pavilions, landscaped courtyards, terraces, and curated exterior lighting.',
     shortDescription:
@@ -519,6 +561,9 @@ export const services: Service[] = [
     number: '14',
     title: 'Facade Designing',
     shortTitle: 'Facade Designing',
+    primaryKeyword: 'Facade Design Services',
+    supportingKeyword: 'Architectural Building Envelopes & Exterior Elevation Cladding',
+    isPair: false,
     description:
       'Sculptural architectural facade design defining identity and curb appeal — harmonizing fluted stonework, tactile louvers, contemporary fenestration, and integrated evening illumination.',
     shortDescription:

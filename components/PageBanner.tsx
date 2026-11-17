@@ -64,6 +64,7 @@ export function PageBanner({
           src="/images/olive-branch.png"
           alt=""
           fill
+          sizes="(max-width: 640px) 160px, (max-width: 1024px) 208px, 240px"
           className="object-contain"
           priority={false}
         />

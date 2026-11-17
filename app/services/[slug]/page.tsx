@@ -12,6 +12,8 @@ import {
 import { Reveal, StaggerContainer, StaggerItem } from "@/components/Reveal";
 import { PageBanner } from "@/components/PageBanner";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return services.map((service) => ({
     slug: service.slug,
@@ -29,12 +31,22 @@ export async function generateMetadata(
   const service = getServiceBySlug(slug);
   if (!service) return {};
 
+  const displayTitle = service.primaryKeyword || service.title;
+  const keywords = [
+    service.primaryKeyword,
+    service.supportingKeyword,
+    service.title,
+    service.shortTitle,
+    siteConfig.name,
+  ].filter(Boolean) as string[];
+
   return {
-    title: `${service.title} — ${siteConfig.name}`,
-    description: service.description,
+    title: `${displayTitle} — ${siteConfig.name}`,
+    description: service.shortDescription || service.description,
+    keywords,
     openGraph: {
-      title: `${service.title} — ${siteConfig.name}`,
-      description: service.description,
+      title: `${displayTitle} — ${siteConfig.name}`,
+      description: service.shortDescription || service.description,
       images: [{ url: service.image || "/images/service-interior-design.jpg" }],
     },
   };
@@ -56,13 +68,19 @@ export default async function ServiceDetailPage(props: ServicePageProps) {
       <PageBanner
         currentPage="Services"
         badge={`Practice ${service.number} • ${service.shortTitle}`}
-        title={service.title}
+        title={service.primaryKeyword || service.title}
         description={service.longDescription || service.description}
         image={service.image || "/images/service-interior-design.jpg"}
-        imageAlt={`${service.title} by ${siteConfig.name}`}
+        imageAlt={`${service.primaryKeyword || service.title} by ${siteConfig.name}`}
         meta={[
           { label: "Discipline", value: service.shortTitle },
-          { label: "Deliverables", value: `${service.deliverables?.length || 4} Core Focus Areas` },
+          {
+            label: service.isPair ? "Supporting Discipline" : "Deliverables",
+            value:
+              service.isPair && service.supportingKeyword
+                ? service.supportingKeyword
+                : `${service.deliverables?.length || 4} Core Focus Areas`,
+          },
           { label: "Studio Model", value: service.forFirms ? "Clients & Design Firms" : "Tailored Atelier" },
         ]}
       />
@@ -77,20 +95,30 @@ export default async function ServiceDetailPage(props: ServicePageProps) {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-6 h-[1px] bg-taupe/60 inline-block" />
                   <span className="text-[10px] sm:text-xs uppercase tracking-[0.24em] text-taupe font-medium">
-                    Our Approach
+                    {service.isPair ? "Supporting Focus & Approach" : "Our Approach"}
                   </span>
                 </div>
               </Reveal>
 
               <Reveal delay={0.1}>
                 <h2 className="font-display text-3xl sm:text-4xl text-charcoal font-normal tracking-tight leading-[1.14]">
-                  {service.shortDescription || service.description}
+                  {service.supportingKeyword || service.shortDescription || service.description}
                 </h2>
               </Reveal>
 
+              {service.isPair && service.supportingKeyword && (
+                <Reveal delay={0.14}>
+                  <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F5F2EC] border border-beige/90 text-xs font-mono text-charcoal/85">
+                    <span className="w-1.5 h-1.5 rounded-full bg-bronze" />
+                    <span className="text-taupe uppercase text-[10px] tracking-widest font-sans font-medium">Supporting Keyword:</span>
+                    <span className="font-medium text-charcoal">{service.supportingKeyword}</span>
+                  </div>
+                </Reveal>
+              )}
+
               <Reveal delay={0.18}>
                 <p className="text-charcoal/75 text-base sm:text-lg leading-relaxed font-normal">
-                  {service.longDescription || service.description}
+                  {service.shortDescription ? `${service.shortDescription} ` : ""}{service.longDescription || service.description}
                 </p>
               </Reveal>
 
@@ -333,7 +361,7 @@ export default async function ServiceDetailPage(props: ServicePageProps) {
                 href="/services"
                 className="inline-flex items-center justify-center px-6 py-3 border border-ivory/30 text-ivory text-xs sm:text-sm tracking-wide font-medium hover:bg-ivory/10 transition-colors duration-300 rounded-full"
               >
-                All 10 Services
+                All {services.length} Services
               </Link>
             </div>
           </div>

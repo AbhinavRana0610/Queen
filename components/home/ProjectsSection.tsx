@@ -214,21 +214,27 @@ export function ProjectsSection() {
       <div className="sticky top-0 h-[100dvh] w-full flex flex-col justify-between pt-16 sm:pt-18 lg:pt-20 pb-5 sm:pb-6 overflow-hidden">
         <div className="container-wide w-full flex flex-col justify-between h-full">
           {/* Top Header */}
-          <div className="flex items-end justify-between border-b border-beige/60 pb-3 sm:pb-4 mb-3 sm:mb-4 shrink-0">
-            <div>
-              <span className="text-[10px] sm:text-xs uppercase tracking-[0.22em] text-taupe font-medium block mb-2">
+          <div className="flex flex-col md:flex-row md:items-end justify-between border-b border-beige/60 pb-3 sm:pb-4 mb-3 sm:mb-4 shrink-0 gap-3">
+            <div className="max-w-3xl">
+              <span className="text-[10px] sm:text-xs uppercase tracking-[0.22em] text-taupe font-medium block mb-1.5">
                 The Portfolio
               </span>
-              <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-charcoal font-normal tracking-tight">
-                A considered way of living.
+              <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] text-charcoal font-normal tracking-tight mb-2 leading-tight">
+                A considered way of life
               </h2>
+              <p className="text-charcoal/75 text-xs sm:text-[13.5px] leading-relaxed max-w-2xl font-normal">
+                Browse through residential interiors, commercial interiors and 3D visualisation work that combines intelligent planning, evocative materiality and well resolved detailing.
+              </p>
+              <p className="text-charcoal/60 text-xs sm:text-[12.5px] leading-relaxed mt-1 font-normal">
+                Each project has its own brief and is designed through a specific design process.
+              </p>
             </div>
 
             <Link
               href="/projects"
-              className="text-xs sm:text-sm text-charcoal underline underline-offset-4 decoration-charcoal/50 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide shrink-0 font-normal"
+              className="text-xs sm:text-sm text-charcoal underline underline-offset-4 decoration-charcoal/50 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide shrink-0 font-normal self-start md:self-end"
             >
-              All projects &#8599;
+              View All Projects
             </Link>
           </div>
 

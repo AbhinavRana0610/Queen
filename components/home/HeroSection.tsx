@@ -19,15 +19,15 @@ export function HeroSection() {
           quality={95}
         />
 
-        {/* Delicate natural gradient ensuring crystal-clear text contrast while preserving natural sunlight and leaf shadows */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#F7F4EE]/35 via-[#F7F4EE]/10 to-transparent w-full md:w-[55%] pointer-events-none" />
+        {/* Ultra-subtle minimal tint preserving natural photograph clarity */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#F7F4EE]/10 via-transparent to-transparent pointer-events-none z-0" />
       </div>
 
       {/* Hero Main Content — split grid with typography on left and circular collage on right */}
       <div className="relative z-10 container-wide w-full my-auto py-2">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* Left Column: Typography & CTAs */}
-          <div className="md:col-span-7 max-w-2xl">
+          {/* Left Column: Typography & CTAs with strict right/left boundaries */}
+          <div className="md:col-span-7 max-w-xl pr-3 sm:pr-6 lg:pr-8">
             {/* Tagline pill / label */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
@@ -41,42 +41,44 @@ export function HeroSection() {
               </span>
             </motion.div>
 
-            {/* Main Editorial Headline — Cormorant Garamond luxury serif with italic flourish */}
+            {/* Main Editorial Headline — Cormorant Garamond luxury serif strictly on 2 lines */}
             <motion.h1
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-              className="font-serif text-[2.75rem] sm:text-5xl md:text-[3.5rem] lg:text-[4.25rem] xl:text-[4.75rem] text-charcoal leading-[1.03] tracking-tight mb-4 sm:mb-5 lg:mb-6 font-normal"
+              className="font-serif text-[1.85rem] xs:text-[2.15rem] sm:text-[2.65rem] md:text-[3rem] lg:text-[3.45rem] xl:text-[3.9rem] text-charcoal leading-[1.08] tracking-tight mb-4 sm:mb-5 font-normal w-fit"
             >
-              <span>Thoughtfully</span>
-              <br />
-              <span>designed.</span>
-              <br />
-              <span className="italic font-normal">Aesthetically refined.</span>
+              <span className="block whitespace-nowrap">Thoughtfully Designed.</span>
+              <span className="block italic font-normal whitespace-nowrap">Beautifully Considered.</span>
             </motion.h1>
 
-            {/* Subheading */}
-            <motion.p
+            {/* Subheading / Description Paragraphs — Formatted with balanced left & right boundaries and pristine contrast */}
+            <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.4 }}
-              className="text-charcoal/80 text-[15px] sm:text-base lg:text-[17px] font-normal max-w-lg mb-6 sm:mb-7 lg:mb-8 leading-relaxed"
+              className="text-[#262420] text-[14px] sm:text-[15px] lg:text-[15.5px] font-normal max-w-[430px] sm:max-w-[450px] lg:max-w-[465px] mb-6 sm:mb-7 leading-relaxed space-y-3"
             >
-              Interior design &amp; 3D visualisation studio translating ideas into well-planned, timeless spaces.
-            </motion.p>
+              <p className="leading-relaxed">
+                Interior design and 3D visualisation for rooms informed by intent, materials, and how we live.
+              </p>
+              <p className="leading-relaxed">
+                We combine imagination and pragmatic principles at Quintessence Atelier, ensuring that the places we create are textured, lucid and have a residual feeling of coherence and identity.
+              </p>
+            </motion.div>
 
             {/* Action Buttons */}
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.55 }}
-              className="flex items-center gap-5 sm:gap-7 flex-wrap"
+              className="flex items-center gap-5 sm:gap-7 flex-wrap pt-0.5"
             >
               <Link
                 href="/projects"
                 className="inline-flex items-center gap-2.5 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-6 sm:px-7 py-3 sm:py-3.5 hover:bg-[#5D3C18] transition-all duration-300 rounded-full shadow-[0_4px_14px_rgba(0,0,0,0.18)] font-medium"
               >
-                Explore Projects
+                Discover Projects
                 <span aria-hidden="true">&rarr;</span>
               </Link>
 
@@ -84,7 +86,7 @@ export function HeroSection() {
                 href="/contact"
                 className="text-xs sm:text-[13px] tracking-wide text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:decoration-charcoal hover:text-[#5D3C18] transition-colors duration-200 font-medium"
               >
-                Discuss Your Space
+                Talk about Your Area
               </Link>
             </motion.div>
           </div>

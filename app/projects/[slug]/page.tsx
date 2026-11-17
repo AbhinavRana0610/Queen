@@ -11,6 +11,8 @@ import {
 import { Reveal, StaggerContainer, StaggerItem } from "@/components/Reveal";
 import { SectionLabel } from "@/components/SectionLabel";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return projects.map((project) => ({
     slug: project.slug,

@@ -4,10 +4,54 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { featuredServices } from "@/lib/data";
+
+interface HomeServiceItem {
+  number: string;
+  title: string;
+  description: string;
+  slug: string;
+  image: string;
+}
+
+const displayServices: HomeServiceItem[] = [
+  {
+    number: "01",
+    title: "Home Interior Design",
+    description: "Bespoke interiors designed to enhance each client's way of life, comfort and daily habits.",
+    slug: "residential-interior-design",
+    image: "/images/service-interior-design.jpg",
+  },
+  {
+    number: "02",
+    title: "Commercial Interior Design",
+    description: "Designed commercial spaces that communicate the essence of a brand and enhance the well-being of those in them.",
+    slug: "commercial-interior-design",
+    image: "/images/project-commercial.jpg",
+  },
+  {
+    number: "03",
+    title: "Space Planning and Layout Design",
+    description: "Well-designed plans keeping movement, functionality, scale, and space in mind.",
+    slug: "space-planning-layout-design",
+    image: "/images/service-space-planning.jpg",
+  },
+  {
+    number: "04",
+    title: "3D Interior Visualisation and Rendering",
+    description: "Beautiful graphical art that clearly shows the relationship between space, materials, furniture and lighting.",
+    slug: "3d-interior-visualisation-rendering",
+    image: "/images/hero-living-room-exact.jpg",
+  },
+  {
+    number: "05",
+    title: "Furniture Design & Custom Furniture Detailing",
+    description: "Concepts of furniture and built-in features grew out of the shape and spirit of the room.",
+    slug: "furniture-design-custom-detailing",
+    image: "/images/detail-travertine-table.jpg",
+  },
+];
 
 export function ServicesSection() {
-  const displayServices = featuredServices;
   const total = displayServices.length;
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -84,8 +128,8 @@ export function ServicesSection() {
       {/* Sticky viewport: remains fixed while user scrolls through the 5 services */}
       <div className="sticky top-0 h-[100dvh] w-full flex flex-col justify-between pt-14 sm:pt-16 pb-4 sm:pb-5 overflow-hidden">
         <div className="container-wide w-full flex flex-col justify-between h-full">
-          {/* Top Header Row matching mockup */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between border-b border-beige/60 pb-2.5 sm:pb-3 mb-2 shrink-0">
+          {/* Top Header Row matching Google Doc */}
+          <div className="flex flex-col md:flex-row md:items-end justify-between border-b border-beige/60 pb-3 sm:pb-4 mb-3 sm:mb-4 shrink-0 gap-3">
             <div>
               <div className="flex items-center gap-2 mb-1 sm:mb-1.5">
                 <span className="w-5 sm:w-7 h-[1px] bg-taupe/60 inline-block" />
@@ -94,23 +138,21 @@ export function ServicesSection() {
                 </span>
               </div>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-[2.5rem] xl:text-[2.75rem] text-charcoal font-normal tracking-tight leading-[1.08]">
-                <span>Spaces imagined.</span>
+                <span>Spaces Imagined.</span>
                 <br />
-                <span>Details considered.</span>
+                <span>Details Considered.</span>
               </h2>
             </div>
 
-            <div className="mt-2 md:mt-0 flex flex-col md:items-end text-left md:text-right">
-              <p className="text-charcoal/75 text-xs sm:text-[13px] max-w-xs mb-1 sm:mb-1.5 leading-relaxed font-normal">
-                Thoughtful design, tailored
-                <br className="hidden sm:inline" />
-                {" "}to the way you live.
+            <div className="mt-2 md:mt-0 flex flex-col md:items-end text-left md:text-right max-w-md">
+              <p className="text-charcoal/75 text-xs sm:text-[13px] mb-2 leading-relaxed font-normal">
+                We collaborate within the realms of interior design, spatial planning, furniture detailing and 3D visualisation to assist and convert preliminary concepts into defined design directions.
               </p>
               <Link
                 href="/services"
                 className="text-xs sm:text-[13px] text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide font-normal"
               >
-                Explore all 14 services &#8599;
+                View All 14 Services
               </Link>
             </div>
           </div>
@@ -187,7 +229,7 @@ export function ServicesSection() {
                           {service.title}
                         </h3>
                         <p className="text-ivory/85 text-xs sm:text-sm leading-relaxed max-w-sm font-normal line-clamp-2">
-                          {service.shortDescription || service.description}
+                          {service.description}
                         </p>
                       </div>
 
@@ -226,21 +268,6 @@ export function ServicesSection() {
                 </motion.div>
               );
             })}
-          </div>
-
-          {/* Bottom Bar matching mockup */}
-          <div className="flex items-center justify-between border-t border-beige/60 pt-3 sm:pt-4 mt-2 sm:mt-3 shrink-0">
-            <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-taupe font-medium">
-              Designed around you
-            </span>
-
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-4 sm:px-5 py-2 sm:py-2.5 hover:bg-bronze transition-colors duration-200 rounded-full"
-            >
-              Discuss your project
-              <span aria-hidden="true">&#8599;</span>
-            </Link>
           </div>
         </div>
       </div>
