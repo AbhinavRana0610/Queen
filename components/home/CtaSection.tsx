@@ -24,12 +24,12 @@ export function CtaSection() {
       <div className="relative z-10 container-wide text-center">
         <Reveal delay={0.1}>
           <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl xl:text-[2.65rem] text-ivory max-w-2xl mx-auto mb-3 sm:mb-4 font-normal tracking-tight leading-[1.18]">
-            Create a space that is so totally you.
+            Let&apos;s Talk About Your Space
           </h2>
         </Reveal>
         <Reveal delay={0.2}>
           <p className="text-ivory/75 text-xs sm:text-sm md:text-[15px] max-w-xl mx-auto mb-6 sm:mb-8 leading-relaxed font-normal">
-            When you are designing new interiors or re-thinking an existing space, we would love to help you realise your ideas.
+            Starting something new, or giving an old room a fresh look? Message us or call us, and tell us what you are thinking.
           </p>
         </Reveal>
         <Reveal delay={0.3}>

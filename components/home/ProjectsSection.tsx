@@ -220,13 +220,10 @@ export function ProjectsSection() {
                 The Portfolio
               </span>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] text-charcoal font-normal tracking-tight mb-2 leading-tight">
-                A considered way of life
+                Rooms We Have Designed
               </h2>
               <p className="text-charcoal/75 text-xs sm:text-[13.5px] leading-relaxed max-w-2xl font-normal">
-                Browse through residential interiors, commercial interiors and 3D visualisation work that combines intelligent planning, evocative materiality and well resolved detailing.
-              </p>
-              <p className="text-charcoal/60 text-xs sm:text-[12.5px] leading-relaxed mt-1 font-normal">
-                Each project has its own brief and is designed through a specific design process.
+                Take a look at our home interiors, commercial spaces and 3D visualisation work. Every project started with a different brief, so each one has its own look.
               </p>
             </div>
 

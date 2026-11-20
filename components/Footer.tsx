@@ -43,10 +43,10 @@ export function Footer() {
               {siteConfig.tagline}
             </p>
             <p className="text-ivory/50 text-sm leading-relaxed max-w-sm">
-              {siteConfig.description}
+              Quintessence Atelier is an interior design studio offering interior design and 3D visualisation for clients and design firms.
             </p>
             <p className="text-xs text-ivory/40 mt-4">
-              Led by {founder.name} &mdash; {founder.role}
+              Led by Radhika k Rawat, Founder &amp; Principal Designer.
             </p>
           </div>
 

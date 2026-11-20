@@ -131,10 +131,10 @@ export function AboutClientContent() {
   const floatingPhotoY = useTransform(scrollYProgress, [0, 0.4], [30, -30]);
 
   const materialSwatches = [
-    { name: "Roman Travertine", desc: "Honed natural stone with organic striations", color: "bg-[#E5DFD4]" },
-    { name: "Raw Belgian Linen", desc: "Tactile, breathable woven drape & upholstery", color: "bg-[#ECE6DC]" },
-    { name: "Smoked American Walnut", desc: "Deep rich architectural grain & joinery", color: "bg-[#7A6958]" },
-    { name: "Hand-Patinated Brass", desc: "Living metal finish that deepens with grace", color: "bg-[#B49E7C]" },
+    { name: "Roman Travertine", desc: "Smooth natural stone with soft, natural lines.", color: "bg-[#E5DFD4]" },
+    { name: "Raw Belgian Linen", desc: "Breathable, textured fabric for curtains and sofas.", color: "bg-[#ECE6DC]" },
+    { name: "Smoked American Walnut", desc: "Deep, rich grain for woodwork and furniture.", color: "bg-[#7A6958]" },
+    { name: "Hand-Finished Brass", desc: "A metal finish that deepens over time.", color: "bg-[#B49E7C]" },
   ];
 
   return (
@@ -144,7 +144,7 @@ export function AboutClientContent() {
         currentPage="About"
         badge="About Quintessence Atelier"
         title="Spaces. Interiors. Craft."
-        description="Quintessence Atelier was founded with the belief that great design lies in the balance between aesthetics, functionality and craftsmanship. We work across interior design and 3D visualisation, helping clients and design firms translate ideas into well-planned, visually compelling spaces."
+        description="Quintessence Atelier started with a simple belief: good design is about how a room looks, how it works and how well it is built. We do interiors and 3D visualisation for individual clients and design firms."
         image="/images/hero-living-room.jpg"
         imageAlt="Quintessence Atelier interior design studio living space"
         meta={[
@@ -265,12 +265,6 @@ export function AboutClientContent() {
                     {studioBeliefs.approach}
                   </p>
                 </Reveal>
-
-                <Reveal delay={0.32}>
-                  <p>
-                    {siteConfig.description}
-                  </p>
-                </Reveal>
               </div>
 
               {/* Studio Signature Signoff */}
@@ -308,7 +302,7 @@ export function AboutClientContent() {
                   <span className="w-2 h-2 rounded-full bg-bronze" />
                 </div>
                 <h3 className="font-display text-2xl sm:text-3xl text-charcoal font-normal tracking-tight mb-4">
-                  Spaces of Enduring Character
+                  Spaces With Lasting Character
                 </h3>
                 <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed font-normal">
                   {studioBeliefs.vision}
@@ -326,7 +320,7 @@ export function AboutClientContent() {
                   <span className="w-2 h-2 rounded-full bg-charcoal" />
                 </div>
                 <h3 className="font-display text-2xl sm:text-3xl text-charcoal font-normal tracking-tight mb-4">
-                  Functional & Detailed Design Solutions
+                  Practical and Detailed Design
                 </h3>
                 <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed font-normal">
                   {studioBeliefs.mission}
@@ -383,27 +377,32 @@ export function AboutClientContent() {
 
                 <Reveal delay={0.1}>
                   <h2 className="font-display text-3xl sm:text-4xl text-charcoal font-normal tracking-tight mb-4 leading-[1.12]">
-                    {founder.name}
+                    Meet {founder.name}
                   </h2>
                 </Reveal>
 
                 <Reveal delay={0.15}>
                   <p className="text-bronze font-medium text-sm sm:text-base mb-4">
-                    {founder.profile}
+                    {founder.role}
                   </p>
                 </Reveal>
 
                 <Reveal delay={0.2}>
-                  <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed mb-6 font-normal">
-                    {founder.bio}
-                  </p>
+                  <div className="space-y-4 text-charcoal/75 text-sm sm:text-base leading-relaxed mb-6 font-normal">
+                    <p>
+                      Radhika is an interior designer and the Principal Designer at Quintessence Atelier. Her work covers space planning, furniture design and 3D visualisation.
+                    </p>
+                    <p>
+                      She works with private clients, architects and design firms, and stays involved from the first meeting to the last detail. Her view is simple: a room should look good, work well and be made with care.
+                    </p>
+                  </div>
                 </Reveal>
 
                 <Reveal delay={0.25}>
                   <div className="p-5 rounded-[2px] bg-[#F4EFEA] border border-beige/80 mb-8">
-                    <span className="text-[10px] uppercase tracking-widest text-taupe font-medium block mb-1">
-                      Collaborative Studio Model
-                    </span>
+                    <h3 className="font-display text-base sm:text-lg text-charcoal font-normal mb-1.5">
+                      How the Studio Works
+                    </h3>
                     <p className="text-charcoal/75 text-xs sm:text-sm leading-relaxed font-normal">
                       {founder.studioModel}
                     </p>
@@ -457,14 +456,9 @@ export function AboutClientContent() {
               </div>
             </Reveal>
             <Reveal delay={0.1}>
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-charcoal font-normal tracking-tight leading-[1.08] mb-4">
-                What guides our work
+              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-charcoal font-normal tracking-tight leading-[1.08]">
+                Principles We Work By
               </h2>
-            </Reveal>
-            <Reveal delay={0.18}>
-              <p className="text-charcoal/70 text-sm sm:text-base leading-relaxed font-normal">
-                Our foundational principles anchor every design decision, ensuring enduring authenticity and spatial integrity.
-              </p>
             </Reveal>
           </div>
 
@@ -472,23 +466,23 @@ export function AboutClientContent() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
             {[
               {
-                title: "Intentional Design",
+                title: "Thoughtful Design",
                 description:
-                  "Every choice — from the grain of a timber to the weight of a curtain — is made with purpose. We design with intention, never by accident.",
+                  "Nothing is added by chance. Even the grain of the wood or the weight of a curtain is chosen for a reason.",
                 materialTag: "Purpose & Proportion",
                 materialTexture: "Architectural Precision",
               },
               {
-                title: "Material Honesty",
+                title: "Honest Materials",
                 description:
-                  "We celebrate natural materials in their truest form. Stone, wood, linen, and metal speak a quiet language of quality and permanence.",
-                materialTag: "Tactility & Truth",
+                  "Stone, wood, linen and metal are left to look like what they are.",
+                materialTag: "Touch & Truth",
                 materialTexture: "Raw Natural Textures",
               },
               {
                 title: "Collaborative Spirit",
                 description:
-                  "The best spaces emerge from genuine partnership. We listen deeply, share openly, and invite our clients and partner firms into every stage of the creative process.",
+                  "We listen, share our thinking and keep clients and partner firms involved at each stage.",
                 materialTag: "Client Partnership",
                 materialTexture: "Shared Dialogue",
               },
@@ -521,12 +515,12 @@ export function AboutClientContent() {
             </Reveal>
             <Reveal delay={0.1}>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-charcoal font-normal tracking-tight leading-[1.08] mb-4">
-                From first conversation to final detail
+                Our Process, Step by Step
               </h2>
             </Reveal>
             <Reveal delay={0.18}>
               <p className="text-charcoal/70 text-sm sm:text-base leading-relaxed font-normal">
-                Our design process is structured to give each project the attention it deserves — moving at a pace that allows ideas to develop naturally and details to be perfected.
+                A project moves at the pace it needs. That gives ideas time to settle and details time to be done properly.
               </p>
             </Reveal>
           </div>
@@ -641,11 +635,11 @@ export function AboutClientContent() {
                 Material Philosophy
               </span>
               <h3 className="font-display text-2xl sm:text-3xl text-charcoal font-normal tracking-tight">
-                Authentic materiality, honestly expressed
+                Materials We Keep Returning To
               </h3>
             </div>
             <p className="text-charcoal/60 text-xs sm:text-sm max-w-sm">
-              We curate stones, timbers, and textiles that age gracefully and acquire character over time.
+              Material selection is a big part of how we work. We lean toward materials that age well and pick up character with use.
             </p>
           </div>
 
@@ -693,13 +687,13 @@ export function AboutClientContent() {
 
           <Reveal delay={0.1}>
             <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-ivory font-normal tracking-tight leading-[1.12] mb-5">
-              Ready to begin your project?
+              Ready to Begin Your Project?
             </h2>
           </Reveal>
 
           <Reveal delay={0.2}>
             <p className="text-ivory/65 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-10 font-normal">
-              We&apos;d love to learn about your space and discuss how we can bring your vision to life.
+              Tell us about your space and what you want from it. We will take it from there.
             </p>
           </Reveal>
 

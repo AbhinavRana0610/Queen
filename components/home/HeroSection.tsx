@@ -41,15 +41,15 @@ export function HeroSection() {
               </span>
             </motion.div>
 
-            {/* Main Editorial Headline — Cormorant Garamond luxury serif strictly on 2 lines */}
+            {/* Main Editorial Headline — Cormorant Garamond luxury serif */}
             <motion.h1
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-              className="font-serif text-[1.85rem] xs:text-[2.15rem] sm:text-[2.65rem] md:text-[3rem] lg:text-[3.45rem] xl:text-[3.9rem] text-charcoal leading-[1.08] tracking-tight mb-4 sm:mb-5 font-normal w-fit"
+              className="font-serif text-[1.85rem] xs:text-[2.15rem] sm:text-[2.65rem] md:text-[3rem] lg:text-[3.25rem] xl:text-[3.65rem] text-charcoal leading-[1.1] tracking-tight mb-4 sm:mb-5 font-normal"
             >
-              <span className="block whitespace-nowrap">Thoughtfully Designed.</span>
-              <span className="block italic font-normal whitespace-nowrap">Beautifully Considered.</span>
+              <span className="block">Interiors That Feel Right</span>
+              <span className="block italic font-normal">The Moment You Walk In</span>
             </motion.h1>
 
             {/* Subheading / Description Paragraphs — Formatted with balanced left & right boundaries and pristine contrast */}
@@ -60,10 +60,10 @@ export function HeroSection() {
               className="text-[#262420] text-[14px] sm:text-[15px] lg:text-[15.5px] font-normal max-w-[430px] sm:max-w-[450px] lg:max-w-[465px] mb-6 sm:mb-7 leading-relaxed space-y-3"
             >
               <p className="leading-relaxed">
-                Interior design and 3D visualisation for rooms informed by intent, materials, and how we live.
+                Interior design and 3D visualisation for rooms shaped by purpose, materials and the way we live.
               </p>
               <p className="leading-relaxed">
-                We combine imagination and pragmatic principles at Quintessence Atelier, ensuring that the places we create are textured, lucid and have a residual feeling of coherence and identity.
+                At Quintessence Atelier, we mix creative ideas with practical thinking. Our spaces feel warm, clear and well put together, with a character that is truly yours.
               </p>
             </motion.div>
 
@@ -78,15 +78,14 @@ export function HeroSection() {
                 href="/projects"
                 className="inline-flex items-center gap-2.5 bg-charcoal text-ivory text-xs sm:text-[13px] tracking-wide px-6 sm:px-7 py-3 sm:py-3.5 hover:bg-[#5D3C18] transition-all duration-300 rounded-full shadow-[0_4px_14px_rgba(0,0,0,0.18)] font-medium"
               >
-                Discover Projects
-                <span aria-hidden="true">&rarr;</span>
+                Discover Projects &rarr;
               </Link>
 
               <Link
                 href="/contact"
                 className="text-xs sm:text-[13px] tracking-wide text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:decoration-charcoal hover:text-[#5D3C18] transition-colors duration-200 font-medium"
               >
-                Talk about Your Area
+                Talk About Your Space
               </Link>
             </motion.div>
           </div>
@@ -150,7 +149,7 @@ export function HeroSection() {
         >
           <span className="w-7 sm:w-8 h-[1px] bg-charcoal/45 inline-block" />
           <span className="text-[11px] sm:text-xs font-serif italic text-charcoal/75 tracking-wide">
-            Considered design. Lasting character.
+            Thoughtful design. Lasting character.
           </span>
         </motion.div>
 

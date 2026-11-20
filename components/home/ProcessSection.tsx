@@ -31,7 +31,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "01",
     title: "Encounter",
-    shortDescription: "We start with your vision, your lifestyle, your practical needs and the personality of your environment.",
+    shortDescription: "We meet, talk and listen. Your needs, your habits and the space itself come first.",
     image: "/images/process-step-1-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[3deg]",
@@ -45,7 +45,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "02",
     title: "Define",
-    shortDescription: "We define the road map, creative driver, and core design elements.",
+    shortDescription: "We settle on a direction and the main design ideas.",
     image: "/images/process-step-2-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "rotate-[1.5deg]",
@@ -59,7 +59,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "03",
     title: "Design",
-    shortDescription: "We create layouts, material boards, lighting concepts and visualisations to help you see the way.",
+    shortDescription: "You see layouts, material boards, lighting ideas and visuals.",
     image: "/images/process-step-3-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[2deg]",
@@ -73,7 +73,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "04",
     title: "Refine",
-    shortDescription: "We examine the specifications, explain design choices, and create the documentation necessary for the defined scope.",
+    shortDescription: "We finalise the details, explain our choices and prepare the papers for the agreed work.",
     image: "/images/process-step-4-portrait.jpg",
     photoAspect: "aspect-[3.6/4.1]",
     cardRotation: "rotate-[3deg]",
@@ -328,9 +328,7 @@ export function ProcessSection() {
 
           {/* Main Headline matching Google Doc */}
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-[3.6rem] xl:text-[4rem] text-charcoal font-normal tracking-tight leading-[1.08]">
-            <span>A Thoughtful Journey.</span>
-            <br />
-            <span>A Unique Space.</span>
+            <span>How We Work With You</span>
           </h2>
         </div>
 

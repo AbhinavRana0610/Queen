@@ -65,9 +65,9 @@ export const siteConfig = {
   name: 'Quintessence Atelier',
   tagline: 'Spaces. Interiors. Craft.',
   description:
-    'Quintessence Atelier is an interior design studio focused on creating thoughtfully designed, functional and aesthetically refined spaces. We work across interior design and 3D visualisation, helping clients and design firms translate ideas into well-planned, visually compelling spaces.',
+    'Quintessence Atelier is an interior design studio offering interior design and 3D visualisation for clients and design firms.',
   approach:
-    'Our approach combines creativity, functionality, material exploration and attention to detail to create designs that feel timeless and personal.',
+    'We want rooms that feel personal and still look right years from now.',
   phone: '+91 9654042979',
   phoneRaw: '9654042979',
   email: 'quintessence.info18@gmail.com',
@@ -93,27 +93,26 @@ export const founder = {
   profile:
     'Interior Designer and Principal Designer at Quintessence Atelier, with experience in interior design, spatial planning, furniture design and 3D visualisation.',
   bio:
-    'Radhika k Rawat leads Quintessence Atelier with a deep conviction that great design lies in the harmonious balance of aesthetics, function, and fine craft. With specialized expertise spanning spatial planning, custom furniture detailing, and photorealistic 3D visualisation, she works closely with private clients, architectural practices, and design firms to shape enduring, personal spaces.',
+    'Radhika is an interior designer and the Principal Designer at Quintessence Atelier. Her work covers space planning, furniture design and 3D visualisation. She works with private clients, architects and design firms, and stays involved from the first meeting to the last detail. Her view is simple: a room should look good, work well and be made with care.',
   behance: 'https://www.behance.net/radhikakushwah',
   instagram: 'https://www.instagram.com/quintessence_atelier?vrfl=MXB1dmw1YTAzeHNzeA%3D%3D&utm_source=qr',
   studioModel:
-    'The studio currently operates with a flexible, project-based approach, collaborating with specialized craftspeople, artisans, and architectural consultants as required for each unique commission.',
+    'The studio works on a project-by-project basis. When a project needs extra skills, we bring in the right skilled craftspeople or architectural consultants.',
 } as const;
 
 // ─────────────────────────────────────────────────────────────
 // Studio Philosophy & Beliefs
 // ─────────────────────────────────────────────────────────────
 export const studioBeliefs = {
-  foundation:
-    'Quintessence Atelier was founded with the belief that great design lies in the balance between aesthetics, functionality and craftsmanship.',
+  foundation: 'Looks, Function and Good Making',
   philosophy:
-    'We approach every space as an opportunity to create something meaningful, where materials, proportions, lighting and details come together to form a cohesive experience.',
-  vision:
-    'Our vision is to create thoughtfully designed spaces that reflect the people who inhabit them while maintaining a strong sense of purpose, character and timeless appeal.',
-  mission:
-    'Our mission is to deliver creative, detail-oriented and functional design solutions through a collaborative and personalised approach.',
+    'Every project is a chance to create something that truly matters to the people who use it. We plan proportions, light, materials and small details together, not one by one.',
   approach:
-    'Our approach combines creativity, functionality, material exploration and attention to detail to create designs that feel timeless and personal.',
+    'We want rooms that feel personal and still look right years from now.',
+  vision:
+    'We want to create spaces that reflect the people who live or work in them, and that keep a clear purpose over time.',
+  mission:
+    'We offer creative, practical and detail-focused design, and we work closely with each client to get there.',
   turnkeyNote:
     'Execution and turnkey services can be discussed based on the project scope and requirements.',
 } as const;
@@ -650,7 +649,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'artisan-kitchen',
-    title: 'Artisan Kitchen & Dining',
+    title: 'Handcrafted Kitchen & Dining',
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
@@ -671,7 +670,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'intimate-dining-room',
-    title: 'Intimate Dining Sanctuary',
+    title: 'Intimate Dining Retreat',
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
@@ -763,28 +762,28 @@ export const processSteps: ProcessStep[] = [
   {
     number: '01',
     title: 'Discover',
-    description: 'We begin by listening — understanding your lifestyle, aspirations, functional requirements, and the unique architectural character of your space.',
+    description: 'We learn about your routine, your goals and the character of the building.',
     shortDescription: 'Your lifestyle, aspirations, and spatial brief.',
     image: '/images/process-step-1-new.jpg',
   },
   {
     number: '02',
     title: 'Define',
-    description: 'Together, we shape a clear creative direction — establishing spatial priorities, functional zoning, mood palettes, and project milestones.',
+    description: 'We agree together on priorities, room zones, colours and key dates.',
     shortDescription: 'The brief, priorities, and creative direction.',
     image: '/images/process-step-2-new.jpg',
   },
   {
     number: '03',
     title: 'Design & Visualise',
-    description: 'We develop detailed design concepts — spatial layouts, photorealistic 3D visualisations, material selections, and custom furniture detailing.',
+    description: 'Layouts, 3D visuals, material choices and custom furniture details take shape.',
     shortDescription: 'Layouts, 3D renders, materials, and lighting.',
     image: '/images/process-step-3-new.jpg',
   },
   {
     number: '04',
     title: 'Refine & Document',
-    description: 'Every detail is resolved with precision — from comprehensive working drawings to bespoke joinery specifications and on-site coordination.',
+    description: 'Working drawings, woodwork details and work on site complete the project.',
     shortDescription: 'Detailed drawings, joinery, and site coordination.',
     image: '/images/process-step-4-new.jpg',
   },

@@ -17,35 +17,35 @@ const displayServices: HomeServiceItem[] = [
   {
     number: "01",
     title: "Home Interior Design",
-    description: "Bespoke interiors designed to enhance each client's way of life, comfort and daily habits.",
+    description: "Interiors planned around your routine, comfort and habits.",
     slug: "residential-interior-design",
     image: "/images/service-interior-design.jpg",
   },
   {
     number: "02",
     title: "Commercial Interior Design",
-    description: "Designed commercial spaces that communicate the essence of a brand and enhance the well-being of those in them.",
+    description: "Workspaces and business interiors that are practical and easy to be in.",
     slug: "commercial-interior-design",
     image: "/images/project-commercial.jpg",
   },
   {
     number: "03",
     title: "Space Planning and Layout Design",
-    description: "Well-designed plans keeping movement, functionality, scale, and space in mind.",
+    description: "Better use of the area you already have, with easier movement and more light.",
     slug: "space-planning-layout-design",
     image: "/images/service-space-planning.jpg",
   },
   {
     number: "04",
     title: "3D Interior Visualisation and Rendering",
-    description: "Beautiful graphical art that clearly shows the relationship between space, materials, furniture and lighting.",
+    description: "See how the room will look before any work begins.",
     slug: "3d-interior-visualisation-rendering",
     image: "/images/hero-living-room-exact.jpg",
   },
   {
     number: "05",
     title: "Furniture Design & Custom Furniture Detailing",
-    description: "Concepts of furniture and built-in features grew out of the shape and spirit of the room.",
+    description: "Pieces made to fit your room and the way you use it.",
     slug: "furniture-design-custom-detailing",
     image: "/images/detail-travertine-table.jpg",
   },
@@ -138,15 +138,15 @@ export function ServicesSection() {
                 </span>
               </div>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-[2.5rem] xl:text-[2.75rem] text-charcoal font-normal tracking-tight leading-[1.08]">
-                <span>Spaces Imagined.</span>
+                <span>From Rough Idea</span>
                 <br />
-                <span>Details Considered.</span>
+                <span>to Finished Room</span>
               </h2>
             </div>
 
             <div className="mt-2 md:mt-0 flex flex-col md:items-end text-left md:text-right max-w-md">
               <p className="text-charcoal/75 text-xs sm:text-[13px] mb-2 leading-relaxed font-normal">
-                We collaborate within the realms of interior design, spatial planning, furniture detailing and 3D visualisation to assist and convert preliminary concepts into defined design directions.
+                You may be planning a home interior, a commercial space or even a single piece of furniture. Whichever it is, we help you turn a rough idea into a clear plan that is ready to build.
               </p>
               <Link
                 href="/services"
