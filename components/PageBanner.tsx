@@ -30,7 +30,7 @@ export function PageBanner({
   meta,
 }: PageBannerProps) {
   return (
-    <section className="relative w-full pt-32 sm:pt-36 lg:pt-42 pb-14 sm:pb-18 lg:pb-22 overflow-hidden border-b border-beige/60 select-none">
+    <section className="relative w-full pt-32 sm:pt-36 lg:pt-42 pb-14 sm:pb-18 lg:pb-22 overflow-hidden border-b border-beige/60">
       {/* Background Architectural Backdrop */}
       <div className="absolute inset-0 z-0">
         <motion.div

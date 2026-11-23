@@ -60,10 +60,10 @@ export function HeroSection() {
               className="text-[#262420] text-[14px] sm:text-[15px] lg:text-[15.5px] font-normal max-w-[430px] sm:max-w-[450px] lg:max-w-[465px] mb-6 sm:mb-7 leading-relaxed space-y-3"
             >
               <p className="leading-relaxed">
-                Interior design and 3D visualisation for rooms shaped by purpose, materials and the way we live.
+                Interior design and 3D visualisation for rooms shaped by your needs, the materials we use and the way you live.
               </p>
               <p className="leading-relaxed">
-                At Quintessence Atelier, we mix creative ideas with practical thinking. Our spaces feel warm, clear and well put together, with a character that is truly yours.
+                At Quintessence Atelier, we mix creative ideas with practical thinking. Our spaces are well planned and look good, with a style that is truly yours.
               </p>
             </motion.div>
 
@@ -149,7 +149,7 @@ export function HeroSection() {
         >
           <span className="w-7 sm:w-8 h-[1px] bg-charcoal/45 inline-block" />
           <span className="text-[11px] sm:text-xs font-serif italic text-charcoal/75 tracking-wide">
-            Thoughtful design. Lasting character.
+            Careful design. Lasting style.
           </span>
         </motion.div>
 

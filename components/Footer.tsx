@@ -43,7 +43,7 @@ export function Footer() {
               {siteConfig.tagline}
             </p>
             <p className="text-ivory/50 text-sm leading-relaxed max-w-sm">
-              Quintessence Atelier is an interior design studio offering interior design and 3D visualisation for clients and design firms.
+              Quintessence Atelier is an interior design studio. We offer interior design, exterior design, 3D visualisation and full project support for clients and design firms.
             </p>
             <p className="text-xs text-ivory/40 mt-4">
               Led by Radhika k Rawat, Founder &amp; Principal Designer.
@@ -204,7 +204,7 @@ export function Footer() {
             © {currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <p className="text-xs text-ivory/30">
-            {siteConfig.tagline} &bull; Crafted with care for spaces that matter.
+            {siteConfig.tagline} &bull; Made with care for spaces that matter.
           </p>
         </div>
       </div>

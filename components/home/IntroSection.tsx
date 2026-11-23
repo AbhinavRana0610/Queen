@@ -68,7 +68,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-charcoal/70 leading-relaxed mb-4 text-base lg:text-[17px]"
             >
-              Great interiors begin with knowing who you are and how you want to use your space. At Quintessence Atelier, we look at how space, light, texture, scale and balance can work together to create the feeling you want.
+              Great interiors begin with knowing who you are and how you want to use your space. At Quintessence Atelier, we look at how space, light, materials, size and balance can work together to create the feeling you want.
             </motion.p>
 
             <motion.p
@@ -78,7 +78,7 @@ export function IntroSection() {
               transition={{ duration: 0.7, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="text-charcoal/70 leading-relaxed mb-8 text-base lg:text-[17px]"
             >
-              Our method brings together polished visuals and everyday usefulness, so every project has a character of its own.
+              We combine good-looking designs with everyday use, so every project has a style of its own.
             </motion.p>
 
             <motion.div

@@ -183,9 +183,16 @@ body {
 
 /* ─── Selection ─────────────────────────────────────────────── */
 
-::selection {
-  background: var(--color-beige);
-  color: var(--color-charcoal);
+::selection,
+*::selection {
+  background: #2563eb !important;
+  color: #ffffff !important;
+}
+
+::-moz-selection,
+*::-moz-selection {
+  background: #2563eb !important;
+  color: #ffffff !important;
 }
 
 /* ─── Reduced motion ────────────────────────────────────────── */

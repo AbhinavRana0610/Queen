@@ -131,10 +131,10 @@ export function AboutClientContent() {
   const floatingPhotoY = useTransform(scrollYProgress, [0, 0.4], [30, -30]);
 
   const materialSwatches = [
-    { name: "Roman Travertine", desc: "Smooth natural stone with soft, natural lines.", color: "bg-[#E5DFD4]" },
-    { name: "Raw Belgian Linen", desc: "Breathable, textured fabric for curtains and sofas.", color: "bg-[#ECE6DC]" },
-    { name: "Smoked American Walnut", desc: "Deep, rich grain for woodwork and furniture.", color: "bg-[#7A6958]" },
-    { name: "Hand-Finished Brass", desc: "A metal finish that deepens over time.", color: "bg-[#B49E7C]" },
+    { name: "Roman Travertine", desc: "Smooth natural stone with soft lines.", color: "bg-[#E5DFD4]" },
+    { name: "Raw Belgian Linen", desc: "Light fabric with a natural feel, used for curtains and sofas.", color: "bg-[#ECE6DC]" },
+    { name: "Smoked American Walnut", desc: "Dark wood with a rich pattern, used for woodwork and furniture.", color: "bg-[#7A6958]" },
+    { name: "Hand-Finished Brass", desc: "A metal finish that gets richer with time.", color: "bg-[#B49E7C]" },
   ];
 
   return (
@@ -144,7 +144,7 @@ export function AboutClientContent() {
         currentPage="About"
         badge="About Quintessence Atelier"
         title="Spaces. Interiors. Craft."
-        description="Quintessence Atelier started with a simple belief: good design is about how a room looks, how it works and how well it is built. We do interiors and 3D visualisation for individual clients and design firms."
+        description="We believe in a simple idea – that good design is about the room: how it looks, how it functions and how it is built. We provide interior design and 3D visualization for end user clients and design companies."
         image="/images/hero-living-room.jpg"
         imageAlt="Quintessence Atelier interior design studio living space"
         meta={[

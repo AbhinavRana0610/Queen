@@ -208,7 +208,7 @@ export function ProjectsSection() {
     // Outer scroll track container: height creates scroll space so user scrolling changes slides
     <section
       ref={containerRef}
-      className="relative h-[320vh] bg-ivory select-none"
+      className="relative h-[320vh] bg-ivory"
     >
       {/* Sticky viewport: remains fixed on screen while user scrolls through all projects */}
       <div className="sticky top-0 h-[100dvh] w-full flex flex-col justify-between pt-16 sm:pt-18 lg:pt-20 pb-5 sm:pb-6 overflow-hidden">
@@ -223,7 +223,7 @@ export function ProjectsSection() {
                 Rooms We Have Designed
               </h2>
               <p className="text-charcoal/75 text-xs sm:text-[13.5px] leading-relaxed max-w-2xl font-normal">
-                Take a look at our home interiors, commercial spaces and 3D visualisation work. Every project started with a different brief, so each one has its own look.
+                Take a look at our home interiors, commercial spaces and 3D visualisation work. Every project started with different needs, so each one has its own look.
               </p>
             </div>
 
@@ -343,7 +343,7 @@ export function ProjectsSection() {
               <motion.div
                 style={{ y: smoothStackY }}
                 onClick={handleNext}
-                className="cursor-pointer group flex flex-col justify-center select-none"
+                className="cursor-pointer group flex flex-col justify-center"
                 role="button"
                 tabIndex={0}
                 aria-label={`Next project: ${nextProject.title}. Click to view next project.`}

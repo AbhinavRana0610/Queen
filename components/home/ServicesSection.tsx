@@ -16,22 +16,22 @@ interface HomeServiceItem {
 const displayServices: HomeServiceItem[] = [
   {
     number: "01",
-    title: "Home Interior Design",
-    description: "Interiors planned around your routine, comfort and habits.",
+    title: "Residential Interior Design",
+    description: "Homes planned around your daily routine and comfort.",
     slug: "residential-interior-design",
     image: "/images/service-interior-design.jpg",
   },
   {
     number: "02",
     title: "Commercial Interior Design",
-    description: "Workspaces and business interiors that are practical and easy to be in.",
+    description: "Offices and shops that are useful and easy to be in.",
     slug: "commercial-interior-design",
     image: "/images/project-commercial.jpg",
   },
   {
     number: "03",
     title: "Space Planning and Layout Design",
-    description: "Better use of the area you already have, with easier movement and more light.",
+    description: "Better use of the space you already have, with easy movement and more light.",
     slug: "space-planning-layout-design",
     image: "/images/service-space-planning.jpg",
   },
@@ -44,8 +44,8 @@ const displayServices: HomeServiceItem[] = [
   },
   {
     number: "05",
-    title: "Furniture Design & Custom Furniture Detailing",
-    description: "Pieces made to fit your room and the way you use it.",
+    title: "Furniture Design and Custom Furniture Detailing",
+    description: "Furniture made to fit your room and the way you use it.",
     slug: "furniture-design-custom-detailing",
     image: "/images/detail-travertine-table.jpg",
   },
@@ -123,7 +123,7 @@ export function ServicesSection() {
     // Outer scroll track container: height provides scroll distance so scrolling expands panels 1 by 1
     <section
       ref={containerRef}
-      className="relative h-[320vh] bg-ivory select-none"
+      className="relative h-[320vh] bg-ivory"
     >
       {/* Sticky viewport: remains fixed while user scrolls through the 5 services */}
       <div className="sticky top-0 h-[100dvh] w-full flex flex-col justify-between pt-14 sm:pt-16 pb-4 sm:pb-5 overflow-hidden">
@@ -138,15 +138,13 @@ export function ServicesSection() {
                 </span>
               </div>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-[2.5rem] xl:text-[2.75rem] text-charcoal font-normal tracking-tight leading-[1.08]">
-                <span>From Rough Idea</span>
-                <br />
-                <span>to Finished Room</span>
+                Rough Idea To Finished Space
               </h2>
             </div>
 
             <div className="mt-2 md:mt-0 flex flex-col md:items-end text-left md:text-right max-w-md">
               <p className="text-charcoal/75 text-xs sm:text-[13px] mb-2 leading-relaxed font-normal">
-                You may be planning a home interior, a commercial space or even a single piece of furniture. Whichever it is, we help you turn a rough idea into a clear plan that is ready to build.
+                You may be planning one room, a full home, a shop or an office. We help with design, layouts, 3D pictures, furniture, lighting, colours and materials. We can also plan the outside of your building and support the work on site. Tell us what you need, and we will turn your idea into a clear plan that is ready to build.
               </p>
               <Link
                 href="/services"
@@ -205,8 +203,8 @@ export function ServicesSection() {
                   </div>
 
                   {/* Top-left number always visible */}
-                  <div className="absolute top-3.5 sm:top-5 left-3.5 sm:left-5 z-20 pointer-events-none">
-                    <span className="font-mono text-xs sm:text-sm text-ivory/85 font-normal tracking-wider">
+                  <div className="absolute top-3.5 sm:top-5 left-3.5 sm:left-5 z-20 select-text">
+                    <span className="font-mono text-xs sm:text-sm text-ivory/85 font-normal tracking-wider select-text">
                       {service.number}
                     </span>
                   </div>
@@ -253,12 +251,12 @@ export function ServicesSection() {
                       animate={{ opacity: 1 }}
                       exit={{ opacity: 0 }}
                       transition={{ duration: 0.3 }}
-                      className="absolute inset-0 pointer-events-none z-10 flex flex-col justify-end p-3 sm:p-4"
+                      className="absolute inset-0 z-10 flex flex-col justify-end p-3 sm:p-4 pointer-events-none"
                     >
                       {/* Vertical Title running upwards on desktop, horizontal on mobile */}
-                      <div className="w-full flex md:justify-center pb-2">
+                      <div className="w-full flex md:justify-center pb-2 pointer-events-auto">
                         <span
-                          className="font-display text-xs sm:text-sm md:text-base lg:text-lg text-ivory/90 font-normal tracking-wide whitespace-nowrap select-none md:[writing-mode:vertical-rl] md:rotate-180"
+                          className="font-display text-xs sm:text-sm md:text-base lg:text-lg text-ivory/90 font-normal tracking-wide whitespace-nowrap select-text md:[writing-mode:vertical-rl] md:rotate-180"
                         >
                           {service.title}
                         </span>

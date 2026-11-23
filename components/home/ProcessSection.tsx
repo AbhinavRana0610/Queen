@@ -30,8 +30,8 @@ interface StepConfig {
 const stepsConfig: StepConfig[] = [
   {
     number: "01",
-    title: "Encounter",
-    shortDescription: "We meet, talk and listen. Your needs, your habits and the space itself come first.",
+    title: "Meet",
+    shortDescription: "We meet, talk and listen. Your needs, your habits and the space come first.",
     image: "/images/process-step-1-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[3deg]",
@@ -44,8 +44,8 @@ const stepsConfig: StepConfig[] = [
   },
   {
     number: "02",
-    title: "Define",
-    shortDescription: "We settle on a direction and the main design ideas.",
+    title: "Plan",
+    shortDescription: "We choose a direction and the main design ideas.",
     image: "/images/process-step-2-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "rotate-[1.5deg]",
@@ -59,7 +59,7 @@ const stepsConfig: StepConfig[] = [
   {
     number: "03",
     title: "Design",
-    shortDescription: "You see layouts, material boards, lighting ideas and visuals.",
+    shortDescription: "You see layouts, material boards, lighting ideas and pictures of the design.",
     image: "/images/process-step-3-new.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "-rotate-[2deg]",
@@ -72,8 +72,8 @@ const stepsConfig: StepConfig[] = [
   },
   {
     number: "04",
-    title: "Refine",
-    shortDescription: "We finalise the details, explain our choices and prepare the papers for the agreed work.",
+    title: "Finish",
+    shortDescription: "We complete the details, explain our choices and prepare the papers for the work we agreed on.",
     image: "/images/process-step-4-portrait.jpg",
     photoAspect: "aspect-[3.6/4.1]",
     cardRotation: "rotate-[3deg]",
@@ -273,7 +273,7 @@ export function ProcessSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-20 sm:py-24 lg:py-28 bg-[#F7F5F0] text-charcoal select-none overflow-hidden"
+      className="relative py-20 sm:py-24 lg:py-28 bg-[#F7F5F0] text-charcoal overflow-hidden"
     >
       {/* Atmospheric Ambient Gradients & Dappled Sunlight Overlays */}
       <div

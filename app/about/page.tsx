@@ -4,7 +4,7 @@ import { AboutClientContent } from "@/components/about/AboutClientContent";
 export const metadata: Metadata = {
   title: "About Us — Quintessence Atelier",
   description:
-    "Quintessence Atelier started with a simple belief: good design is about how a room looks, how it works and how well it is built. We do interiors and 3D visualisation for individual clients and design firms.",
+    "We believe in a simple idea – that good design is about the room: how it looks, how it functions and how it is built. We provide interior design and 3D visualization for end user clients and design companies.",
 };
 
 export default function AboutPage() {

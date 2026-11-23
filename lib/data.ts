@@ -65,7 +65,7 @@ export const siteConfig = {
   name: 'Quintessence Atelier',
   tagline: 'Spaces. Interiors. Craft.',
   description:
-    'Quintessence Atelier is an interior design studio offering interior design and 3D visualisation for clients and design firms.',
+    'Quintessence Atelier is an interior design studio. We offer interior design, exterior design, 3D visualisation and full project support for clients and design firms.',
   approach:
     'We want rooms that feel personal and still look right years from now.',
   phone: '+91 9654042979',
@@ -131,7 +131,7 @@ export const services: Service[] = [
     description:
       'Complete residential interior design solutions tailored to the rhythms of daily living — encompassing spatial planning, material selection, bespoke furnishings, and art curation brought together with a cohesive, enduring design vision.',
     shortDescription:
-      'Personalised interiors shaped around individual lifestyles, comfort, and everyday routines.',
+      'Homes planned around your daily routine and comfort.',
     longDescription:
       'Our residential practice is rooted in creating deeply personal sanctuaries that celebrate the harmony between architectural proportion and tactile material warmth. Every residence is tailored around your daily routines, natural daylight trajectories, and intimate moments of gathering.',
     idealFor:
@@ -166,7 +166,7 @@ export const services: Service[] = [
     description:
       'Thoughtful commercial environments that strengthen brand identity, elevate customer experience, and enhance day-to-day workplace flow for teams and clients alike.',
     shortDescription:
-      "Purposeful commercial environments that express a brand's character and support the people who use them.",
+      'Offices and shops that are useful and easy to be in.',
     longDescription:
       'Commercial spaces must seamlessly embody brand identity while establishing fluid functional flow for customers, guests, and operational teams. We design immersive environments that leave an unforgettable first impression and foster meaningful human interaction.',
     idealFor:
@@ -201,7 +201,7 @@ export const services: Service[] = [
     description:
       'Strategic spatial analysis, circulation ergonomics, and layout design that maximises flow, functionality, and natural daylight while honouring the architectural character of every room.',
     shortDescription:
-      'Thoughtful layouts that consider movement, functionality, proportion, and available space.',
+      'Better use of the space you already have, with easy movement and more light.',
     longDescription:
       'Space planning is the architectural foundation of exceptional interior design. We analyze structural boundaries, daylight angles, sightlines, and human movement to establish layouts that maximize spatial breathing room and intuitive functionality.',
     idealFor:
@@ -234,7 +234,7 @@ export const services: Service[] = [
     description:
       'Early-stage creative discovery, mood curation, thematic direction, and design consultation — ideal for clients and developers seeking clear aesthetic clarity and professional direction.',
     shortDescription:
-      'Creative direction, mood palettes, and strategic design advisory.',
+      'Talk through your ideas with us and settle on a clear design direction.',
     longDescription:
       'Early-stage concept development clarifies creative vision, avoids costly aesthetic missteps, and sets the tone for your entire project. Through focused consultative workshops, we formulate bespoke mood directions, cohesive color stories, and spatial frameworks.',
     idealFor:
@@ -267,7 +267,7 @@ export const services: Service[] = [
     description:
       'Photorealistic 3D interior renders and CGI for private clients, architectural studios, and design firms — helping visualize proportions, lighting, and materiality with absolute fidelity before execution begins.',
     shortDescription:
-      'Visual representations that communicate the relationship between space, materials, furniture, and lighting.',
+      'See how the room will look before any work begins.',
     longDescription:
       'Our high-calibre 3D visualisation studio translates 2D drawings, CAD layouts, and conceptual sketches into hyper-realistic CGI representations. We accurately simulate physical lighting behavior, diurnal sunlight conditions, and authentic surface textures with meticulous accuracy.',
     idealFor:
@@ -302,7 +302,7 @@ export const services: Service[] = [
     description:
       'Custom furniture design crafted to exact spatial proportions. From sculptural stone tables to custom fluted headboards, bespoke cabinetry, and tailored upholstery detailed with precision millwork drawings.',
     shortDescription:
-      'Furniture concepts and built-in elements developed in response to the proportions and character of an interior.',
+      'Furniture made to fit your room and the way you use it.',
     longDescription:
       'Mass-manufactured furniture rarely fits bespoke room proportions perfectly. Quintessence Atelier designs individual furniture pieces and built-in architectural joinery tailored to the millimeter — from fluted headboards and sculptural stone coffee tables to walk-in dressing suites.',
     idealFor:
@@ -335,7 +335,7 @@ export const services: Service[] = [
     description:
       'Integrated architectural lighting schemes, cove detailing, and false ceiling profiles that sculpt ambient, task, and accent lighting for balanced warmth and spatial depth.',
     shortDescription:
-      'Atmospheric illumination layers and sculptural ceiling architecture.',
+      'Ceilings and lights that set the mood of the room.',
     longDescription:
       'Lighting transforms emotional response to a space. We design holistic, multi-tiered illumination schemes that orchestrate ambient ceiling coves, functional task lights, and sculptural focal luminaires into a harmonious symphony of warm light.',
     idealFor:
@@ -368,7 +368,7 @@ export const services: Service[] = [
     description:
       'Curated palettes of natural stone, honest timber, woven textiles, and refined paints that celebrate tactile authenticity and age gracefully over time.',
     shortDescription:
-      'Curated palettes of natural stones, honest timbers, and tactile textiles.',
+      'Help in choosing the right materials, finishes and colours.',
     longDescription:
       'Every material has a voice. Our curated tactile approach unites natural stones, honest timbers, hand-applied lime plasters, woven linens, and nuanced paint shades that develop richer character with the passage of time.',
     idealFor:
@@ -401,7 +401,7 @@ export const services: Service[] = [
     description:
       'Comprehensive architectural drawing sets including electrical layouts, plumbing schematics, joinery sections, floor tiling patterns, and complete technical specifications for seamless site execution.',
     shortDescription:
-      'Precise technical drafting, joinery sections, and contractor documentation.',
+      'Clear drawings and papers that guide the work on site.',
     longDescription:
       'Design beauty is only realized when backed by rigorous technical documentation. Our comprehensive architectural drawing sets eliminate ambiguity on-site, reduce costly contractor errors, and ensure exact alignment with design specifications.',
     idealFor:
@@ -434,7 +434,7 @@ export const services: Service[] = [
     description:
       'The finishing artistic layer — sourcing art pieces, curated accessories, soft furnishings, and botanical accents, paired with on-site design coordination to ensure flawless aesthetic harmony.',
     shortDescription:
-      'Final layer styling, artwork curation, and on-site coordination.',
+      'Final touches and smooth planning between everyone on the project.',
     longDescription:
       'The final layer is what transforms an interior from an architectural shell into a warm, soul-stirring home. We curate art pieces, bespoke vessels, books, soft throws, and botanical elements, accompanied by hands-on on-site coordination to polish every vignette.',
     idealFor:
@@ -467,7 +467,7 @@ export const services: Service[] = [
     description:
       'Rigorous on-site technical supervision and contractor coordination — bridging design drawings and master craftsmen to maintain uncompromising finish quality and schedule integrity.',
     shortDescription:
-      'On-site technical supervision, vendor alignment, and precision build quality.',
+      'Help on site, so the final result matches the design.',
     longDescription:
       'Execution is the crucible where design blueprints become reality. Quintessence Atelier provides detailed on-site technical supervision and multi-disciplinary contractor coordination — overseeing structural alignments, millwork fitment, electrical accuracy, and material installations at every milestone.',
     idealFor:
@@ -500,7 +500,7 @@ export const services: Service[] = [
     description:
       'Single-window turnkey design-and-build solutions from bare shell to final handover — orchestrating spatial architecture, civil works, bespoke millwork, procurement, and styling under unified accountability.',
     shortDescription:
-      'Complete concept-to-handover design, build, and fit-out management.',
+      'One team to take care of your project from start to finish.',
     longDescription:
       'Our turnkey service delivers peace of mind through a seamless, single-window execution model. From architectural layouts and structural adjustments to custom furniture fabrication, services engineering, and final artistic staging, we oversee every facet with uncompromising craftsmanship and transparent project control.',
     idealFor:
@@ -533,7 +533,7 @@ export const services: Service[] = [
     description:
       'Cohesive exterior design creating fluid indoor-outdoor harmony — extending architectural elegance across outdoor living pavilions, landscaped courtyards, terraces, and curated exterior lighting.',
     shortDescription:
-      'Outdoor living spaces, terraces, courtyards, and landscape harmony.',
+      'A good-looking outside for your home or building.',
     longDescription:
       'Exterior design is the natural architectural extension of the interior sanctuary. We design outdoor living terraces, entry porticos, landscaped courtyards, and open-air pavilions with weather-resilient natural stone, warm timbers, and architectural illumination that celebrate the surrounding environment.',
     idealFor:
@@ -558,15 +558,15 @@ export const services: Service[] = [
   },
   {
     number: '14',
-    title: 'Facade Designing',
-    shortTitle: 'Facade Designing',
+    title: 'Facade Design',
+    shortTitle: 'Facade Design',
     primaryKeyword: 'Facade Design Services',
     supportingKeyword: 'Architectural Building Envelopes & Exterior Elevation Cladding',
     isPair: false,
     description:
       'Sculptural architectural facade design defining identity and curb appeal — harmonizing fluted stonework, tactile louvers, contemporary fenestration, and integrated evening illumination.',
     shortDescription:
-      'Architectural building envelopes, sculptural elevations, and exterior cladding.',
+      'A front view that is attractive and suits the style of the building.',
     longDescription:
       'A facade is a building’s primary architectural expression and emotional statement. We design contemporary, sculptural facades incorporating fluted natural stones, textured lime plasters, bronze metal louvers, and bespoke fenestration that elevate visual presence while optimizing solar shading and thermal performance.',
     idealFor:
@@ -601,8 +601,8 @@ export const featuredServices: Service[] = services.filter((s) => s.featured);
 export const projects: Project[] = [
   {
     slug: 'serene-living-room',
-    title: 'Serene Living Room',
-    category: 'Residential',
+    title: 'Peaceful Living Room',
+    category: 'Home',
     status: 'completed',
     statusLabel: 'Completed Project',
     coverImage: '/images/hero-living-room-exact.jpg',
@@ -619,7 +619,7 @@ export const projects: Project[] = [
     ],
     description:
       'A warm, open-plan living space designed around natural light and organic materials, creating an atmosphere of calm sophistication.',
-    subtitle: 'Warm textures. Natural light. Thoughtful details.',
+    subtitle: 'Warm materials. Natural light. Careful details.',
     detailImage: '/images/detail-travertine-table.jpg',
     longDescription:
       'This residential living room was conceived as a retreat — a place where natural materials, considered proportions, and soft natural light converge to create a space that feels both refined and deeply comfortable. The material palette draws on warm woods, bouclé textiles, and hand-finished plaster walls.',
@@ -628,7 +628,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'contemporary-bedroom-suite',
-    title: 'Contemporary Bedroom Suite',
+    title: 'Modern Bedroom Suite',
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
@@ -649,7 +649,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'artisan-kitchen',
-    title: 'Handcrafted Kitchen & Dining',
+    title: 'Handmade Kitchen & Dining',
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
@@ -670,7 +670,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'intimate-dining-room',
-    title: 'Intimate Dining Retreat',
+    title: 'Cosy Dining Corner',
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
