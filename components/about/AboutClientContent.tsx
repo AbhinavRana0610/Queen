@@ -653,9 +653,9 @@ export function AboutClientContent() {
                   <span className="block font-display text-base text-charcoal font-medium group-hover:text-bronze transition-colors">
                     {item.name}
                   </span>
-                  <span className="block text-xs text-charcoal/60 leading-snug mt-1 font-normal">
+                  <p className="text-xs text-charcoal/60 mt-1 font-normal">
                     {item.desc}
-                  </span>
+                  </p>
                 </div>
               </Reveal>
             ))}

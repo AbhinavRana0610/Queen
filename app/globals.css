@@ -44,6 +44,41 @@ body {
   overflow-x: hidden;
 }
 
+/* ─── Body Paragraphs & Multi-line Descriptions: Straight Edges ─── */
+
+p,
+.body-paragraph,
+.prose p,
+.text-justify {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: left;
+  -webkit-text-align-last: left;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  line-height: 1.6;
+}
+
+/* Ensure all multi-line body paragraphs maintain clean straight edges */
+p:not([role="dialog"] *):not(nav *) {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: left;
+  -webkit-text-align-last: left;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  line-height: 1.6;
+}
+
+/* Normalize leading utility on body paragraphs to maintain strict 1.6 line-height */
+p.leading-relaxed,
+p.leading-normal,
+p.leading-loose {
+  line-height: 1.6;
+}
+
 /* ─── Typography Utilities ──────────────────────────────────── */
 
 .font-display {

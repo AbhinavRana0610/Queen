@@ -257,14 +257,14 @@ export default function ServicesPage() {
             <div className="w-14 h-14 rounded-full bg-[#F4EFEA] border border-beige flex items-center justify-center text-charcoal shrink-0 font-display text-xl">
               QA
             </div>
-            <div className="flex-1 text-center md:text-left">
+            <div className="flex-1 text-left">
               <span className="text-[10px] uppercase tracking-widest text-taupe font-medium block mb-1">
                 Turnkey & Site Delivery
               </span>
               <h3 className="font-display text-xl sm:text-2xl text-charcoal font-normal tracking-tight mb-2">
                 Turnkey & Execution Services
               </h3>
-              <p className="text-charcoal/70 text-sm leading-relaxed font-normal">
+              <p className="text-charcoal/70 text-sm font-normal">
                 {studioBeliefs.turnkeyNote} Our team collaborates with seasoned civil contractors, bespoke joinery workshops, and MEP professionals to ensure that the physical build reflects the precision of our design documentation.
               </p>
             </div>

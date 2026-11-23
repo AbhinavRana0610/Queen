@@ -142,13 +142,13 @@ export function ServicesSection() {
               </h2>
             </div>
 
-            <div className="mt-2 md:mt-0 flex flex-col md:items-end text-left md:text-right max-w-md">
-              <p className="text-charcoal/75 text-xs sm:text-[13px] mb-2 leading-relaxed font-normal">
+            <div className="mt-2 md:mt-0 flex flex-col items-start text-left max-w-md">
+              <p className="text-charcoal/75 text-xs sm:text-[13px] mb-2 font-normal">
                 You may be planning one room, a full home, a shop or an office. We help with design, layouts, 3D pictures, furniture, lighting, colours and materials. We can also plan the outside of your building and support the work on site. Tell us what you need, and we will turn your idea into a clear plan that is ready to build.
               </p>
               <Link
                 href="/services"
-                className="text-xs sm:text-[13px] text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide font-normal"
+                className="text-xs sm:text-[13px] text-charcoal underline underline-offset-4 decoration-charcoal/60 hover:text-bronze hover:decoration-bronze transition-colors tracking-wide font-normal self-start"
               >
                 View All 14 Services
               </Link>
