@@ -33,11 +33,13 @@ export function Header() {
   }, []);
 
   // Close menus on route change
-  useEffect(() => {
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setIsMobileMenuOpen(false);
     setIsServicesDropdownOpen(false);
     setIsMobileServicesOpen(false);
-  }, [pathname]);
+  }
 
   // Close on Escape
   useEffect(() => {

@@ -1,9 +1,11 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { siteConfig, founder } from "@/lib/data";
+import { siteConfig } from "@/lib/data";
+
+const emptySubscribe = () => () => {};
 
 const footerLinks = [
   { href: "/", label: "Home" },
@@ -14,11 +16,11 @@ const footerLinks = [
 ];
 
 export function Footer() {
-  const [currentYear, setCurrentYear] = useState(2026);
-
-  useEffect(() => {
-    setCurrentYear(new Date().getFullYear());
-  }, []);
+  const currentYear = useSyncExternalStore(
+    emptySubscribe,
+    () => new Date().getFullYear(),
+    () => 2026
+  );
 
   return (
     <footer className="bg-charcoal text-ivory/80" role="contentinfo">
