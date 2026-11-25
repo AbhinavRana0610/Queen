@@ -137,7 +137,7 @@ export const services: Service[] = [
     idealFor:
       'Private homeowners, luxury penthouses, duplex residences, and bespoke family villas looking for cohesive, timeless spaces.',
     image: '/images/service-interior-design.jpg',
-    insetDetail: '/images/service-material-palette.jpg',
+    insetDetail: '/images/inset-residential.jpg',
     slug: 'residential-interior-design',
     featured: true,
     scope: ['Private Residences', 'Luxury Penthouses', 'Bespoke Apartments', 'Villas & Holiday Homes'],
@@ -172,7 +172,7 @@ export const services: Service[] = [
     idealFor:
       'Boutique retail brands, creative studios, modern hospitality spaces, and executive workplace venues seeking distinct aesthetic presence.',
     image: '/images/project-commercial.jpg',
-    insetDetail: '/images/project-dining.jpg',
+    insetDetail: '/images/inset-commercial.jpg',
     slug: 'commercial-interior-design',
     featured: true,
     scope: ['Boutique Retail', 'Creative Studios', 'Hospitality & Dining', 'Executive Workspaces'],
@@ -207,7 +207,7 @@ export const services: Service[] = [
     idealFor:
       'New construction builds, bare-shell properties, and floorplan renovations where optimizing flow and volume is paramount.',
     image: '/images/service-space-planning.jpg',
-    insetDetail: '/images/detail-travertine-table.jpg',
+    insetDetail: '/images/inset-space-planning.jpg',
     slug: 'space-planning-layout-design',
     featured: true,
     scope: ['Functional Zoning', 'Circulation & Flow Analysis', 'Ergonomic Space Optimisation', 'Furniture Layouts'],
@@ -240,7 +240,7 @@ export const services: Service[] = [
     idealFor:
       'Clients, developers, and homeowners seeking professional aesthetic clarity, direction, and feasibility before committing to full build.',
     image: '/images/studio-about.jpg',
-    insetDetail: '/images/service-material-palette.jpg',
+    insetDetail: '/images/inset-concept.jpg',
     slug: 'concept-development-design-consultation',
     featured: false,
     scope: ['Mood & Theme Boards', 'Design Direction Workshops', 'Aesthetic Consultation', 'Spatial Feasibility'],
@@ -273,7 +273,7 @@ export const services: Service[] = [
     idealFor:
       'Private homeowners, architecture studios, interior design firms, real estate developers, and custom furniture makers.',
     image: '/images/hero-living-room-exact.jpg',
-    insetDetail: '/images/project-office.jpg',
+    insetDetail: '/images/inset-3d-visualisation.jpg',
     slug: '3d-interior-visualisation-rendering',
     featured: true,
     forFirms: true,
@@ -308,7 +308,7 @@ export const services: Service[] = [
     idealFor:
       'Clients requiring bespoke, sculptural furniture pieces precisely fitted to room proportions where off-the-shelf items fall short.',
     image: '/images/detail-travertine-table.jpg',
-    insetDetail: '/images/service-interior-design.jpg',
+    insetDetail: '/images/inset-furniture.jpg',
     slug: 'furniture-design-custom-detailing',
     featured: true,
     scope: ['Custom Joinery & Millwork', 'Sculptural Tables & Seating', 'Fluted & Acoustic Detailing', 'Bespoke Hardware'],
@@ -341,7 +341,7 @@ export const services: Service[] = [
     idealFor:
       'Spaces seeking balanced, glare-free illumination, atmospheric depth, and sculptural ceiling geometry.',
     image: '/images/project-dining.jpg',
-    insetDetail: '/images/hero-living-room.jpg',
+    insetDetail: '/images/inset-ceiling-lighting.jpg',
     slug: 'ceiling-lighting-false-ceiling-design',
     featured: false,
     scope: ['Layered Lighting Plans', 'False Ceiling Profiles', 'Cove & Ambient Detailing', 'Fixture Selection'],
@@ -374,7 +374,7 @@ export const services: Service[] = [
     idealFor:
       'Homeowners and firms looking for harmonious palettes that age gracefully with authentic patinas rather than superficial trends.',
     image: '/images/service-material-palette.jpg',
-    insetDetail: '/images/studio-about.jpg',
+    insetDetail: '/images/inset-materials.jpg',
     slug: 'material-finish-colour-selection',
     featured: false,
     scope: ['Stone & Marble Specifications', 'Timber Finishes & Veneers', 'Textile & Drapery Palettes', 'Curated Wall Finishes'],
@@ -407,7 +407,7 @@ export const services: Service[] = [
     idealFor:
       'Contractors, civil teams, and project managers who require millimeter-accurate technical documentation for flawless construction.',
     image: '/images/process-approach-desk.jpg',
-    insetDetail: '/images/process-step-2-new.jpg',
+    insetDetail: '/images/inset-working-drawings.jpg',
     slug: 'detailed-working-drawings-documentation',
     featured: false,
     scope: ['Electrical & Lighting Layouts', 'Plumbing & Sanitation Drawings', 'Detailed Millwork Sections', 'Site Construction Sets'],
@@ -440,7 +440,7 @@ export const services: Service[] = [
     idealFor:
       'Completed builds needing the final layer of soul, artwork curation, tactile accessories, and site oversight.',
     image: '/images/project-kitchen.jpg',
-    insetDetail: '/images/project-bathroom.jpg',
+    insetDetail: '/images/inset-styling.jpg',
     slug: 'interior-styling-design-coordination',
     featured: false,
     scope: ['Art & Decor Sourcing', 'Soft Furnishing Coordination', 'Object & Artifact Placement', 'Site Design Oversight'],
@@ -472,8 +472,8 @@ export const services: Service[] = [
       'Execution is the crucible where design blueprints become reality. Quintessence Atelier provides detailed on-site technical supervision and multi-disciplinary contractor coordination — overseeing structural alignments, millwork fitment, electrical accuracy, and material installations at every milestone.',
     idealFor:
       'Homeowners, architectural practices, and design firms requiring hands-on technical site oversight to safeguard design fidelity and eliminate contractor deviations.',
-    image: '/images/process-step-4-new.jpg',
-    insetDetail: '/images/process-approach-desk.jpg',
+    image: '/images/service-execution-support.jpg',
+    insetDetail: '/images/inset-execution.jpg',
     slug: 'interior-execution-support',
     featured: false,
     scope: ['Site Quality Audits', 'Contractor Technical Coordination', 'Material Sample Sign-Offs', 'Snagging & Defect Rectification'],
@@ -505,8 +505,8 @@ export const services: Service[] = [
       'Our turnkey service delivers peace of mind through a seamless, single-window execution model. From architectural layouts and structural adjustments to custom furniture fabrication, services engineering, and final artistic staging, we oversee every facet with uncompromising craftsmanship and transparent project control.',
     idealFor:
       'Discerning clients and homeowners seeking end-to-end design and build execution without the stress of managing disparate contractors.',
-    image: '/images/hero-living-room.jpg',
-    insetDetail: '/images/detail-travertine-table.jpg',
+    image: '/images/service-turnkey-projects.jpg',
+    insetDetail: '/images/inset-turnkey.jpg',
     slug: 'turnkey-projects',
     featured: false,
     scope: ['Single-Point Accountability', 'Complete Design & Build', 'Procurement & Material Management', 'Ready-to-Live Handover'],
@@ -539,7 +539,7 @@ export const services: Service[] = [
     idealFor:
       'Luxury villas, farmhouses, residential bungalows, and penthouse terraces seeking refined indoor-outdoor spatial flow.',
     image: '/images/service-exterior-design.jpg',
-    insetDetail: '/images/cta-architectural.jpg',
+    insetDetail: '/images/inset-exterior.jpg',
     slug: 'exterior-design',
     featured: false,
     scope: ['Terrace & Patio Architecture', 'Courtyard & Entry Design', 'Outdoor Lighting Schemes', 'Weather-Resilient Materiality'],
@@ -572,7 +572,7 @@ export const services: Service[] = [
     idealFor:
       'Modern residential villas, boutique commercial headquarters, and architectural renovations seeking an iconic, enduring presence.',
     image: '/images/service-facade-designing.jpg',
-    insetDetail: '/images/cta-architectural.jpg',
+    insetDetail: '/images/inset-facade.jpg',
     slug: 'facade-designing',
     featured: false,
     scope: ['Architectural Elevation Design', 'Facade Cladding & Stone Finishes', 'Louver & Shading Systems', 'Facade Accent Illumination'],
@@ -605,22 +605,22 @@ export const projects: Project[] = [
     category: 'Home',
     status: 'completed',
     statusLabel: 'Completed Project',
-    coverImage: '/images/hero-living-room-exact.jpg',
+    coverImage: '/images/project-serene-living.jpg',
     coverAlt: 'Spacious living room with travertine fireplace, built-in shelving, travertine coffee table, and bouclé furnishings',
     gallery: [
       {
-        src: '/images/hero-living-room-exact.jpg',
+        src: '/images/project-serene-living.jpg',
         alt: 'Main living area with travertine fireplace and natural daylight',
       },
       {
-        src: '/images/detail-travertine-table.jpg',
+        src: '/images/project-serene-detail.jpg',
         alt: 'Close-up detail of custom travertine slab coffee table with artisanal bowl',
       },
     ],
     description:
       'A warm, open-plan living space designed around natural light and organic materials, creating an atmosphere of calm sophistication.',
     subtitle: 'Warm materials. Natural light. Careful details.',
-    detailImage: '/images/detail-travertine-table.jpg',
+    detailImage: '/images/project-serene-detail.jpg',
     longDescription:
       'This residential living room was conceived as a retreat — a place where natural materials, considered proportions, and soft natural light converge to create a space that feels both refined and deeply comfortable. The material palette draws on warm woods, bouclé textiles, and hand-finished plaster walls.',
     featured: true,
@@ -653,18 +653,18 @@ export const projects: Project[] = [
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
-    coverImage: '/images/project-kitchen.jpg',
+    coverImage: '/images/project-artisan-kitchen.jpg',
     coverAlt: 'Kitchen with marble island, walnut cabinetry, and brass pendant lights',
     gallery: [
       {
-        src: '/images/project-kitchen.jpg',
+        src: '/images/project-artisan-kitchen.jpg',
         alt: 'Open-plan kitchen with marble waterfall island',
       },
     ],
     description:
       'A kitchen designed for both culinary artistry and everyday gathering, centred around a sculptural marble island and warm walnut cabinetry.',
     subtitle: 'Honed marble. Walnut cabinetry. Architectural flow.',
-    detailImage: '/images/project-kitchen.jpg',
+    detailImage: '/images/project-artisan-kitchen.jpg',
     featured: true,
     displayOrder: 3,
   },
@@ -674,18 +674,18 @@ export const projects: Project[] = [
     category: 'Residential',
     status: 'completed',
     statusLabel: 'Completed Project',
-    coverImage: '/images/project-dining.jpg',
+    coverImage: '/images/project-intimate-dining.jpg',
     coverAlt: 'Dining room with statement chandelier, upholstered chairs, and evening ambiance',
     gallery: [
       {
-        src: '/images/project-dining.jpg',
+        src: '/images/project-intimate-dining.jpg',
         alt: 'Formal dining room with warm evening lighting',
       },
     ],
     description:
       'An intimate dining room designed for evening entertaining, featuring a statement chandelier and rich material contrasts.',
     subtitle: 'Atmospheric lighting. Textured linens. Curated craft.',
-    detailImage: '/images/project-dining.jpg',
+    detailImage: '/images/project-intimate-dining.jpg',
     featured: true,
     displayOrder: 4,
   },
@@ -733,18 +733,18 @@ export const projects: Project[] = [
     category: 'Commercial',
     status: 'completed',
     statusLabel: 'Completed Project',
-    coverImage: '/images/project-commercial.jpg',
+    coverImage: '/images/project-boutique-retail.jpg',
     coverAlt: 'Upscale boutique interior with marble floors, brass shelving, and curated displays',
     gallery: [
       {
-        src: '/images/project-commercial.jpg',
+        src: '/images/project-boutique-retail.jpg',
         alt: 'Commercial retail interior with premium finishes',
       },
     ],
     description:
       'A boutique retail environment that elevates the shopping experience through considered material choices, atmospheric lighting, and flexible display systems.',
     subtitle: 'Sculptural arches. Warm terrazzo. Immersive retail.',
-    detailImage: '/images/project-commercial.jpg',
+    detailImage: '/images/project-boutique-retail.jpg',
     featured: true,
     displayOrder: 7,
   },

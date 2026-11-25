@@ -145,7 +145,7 @@ export function AboutClientContent() {
         badge="About Quintessence Atelier"
         title="Spaces. Interiors. Craft."
         description="We believe in a simple idea – that good design is about the room: how it looks, how it functions and how it is built. We provide interior design and 3D visualization for end user clients and design companies."
-        image="/images/hero-living-room.jpg"
+        image="/images/banner-about.jpg"
         imageAlt="Quintessence Atelier interior design studio living space"
         meta={[
           { label: "Founder & Lead", value: founder.name },
@@ -188,7 +188,7 @@ export function AboutClientContent() {
                   <div className="relative bg-[#FAF9F6] p-3 sm:p-4 pb-5 rounded-[2px] border border-[#E8E2D5] shadow-[0_20px_45px_rgba(41,39,34,0.12)]">
                     <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1px] bg-[#EAE5DC]">
                       <Image
-                        src="/images/studio-about.jpg"
+                        src="/images/about-archive-workspace.jpg"
                         alt="Interior design studio workspace with material samples and mood boards"
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -210,7 +210,7 @@ export function AboutClientContent() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-[1px] mb-2 bg-[#EAE5DC]">
                       <Image
-                        src="/images/detail-travertine-table.jpg"
+                        src="/images/about-archive-craft.jpg"
                         alt="Tactile stone and material detail"
                         fill
                         className="object-cover"
@@ -667,7 +667,7 @@ export function AboutClientContent() {
       <section className="relative py-24 sm:py-28 lg:py-32 bg-charcoal text-ivory overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/cta-architectural.jpg"
+            src="/images/cta-about.jpg"
             alt=""
             fill
             className="object-cover opacity-20 mix-blend-luminosity"

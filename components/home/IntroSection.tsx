@@ -122,7 +122,7 @@ export function IntroSection() {
               className="relative aspect-[4/3] img-zoom rounded-sm overflow-hidden shadow-[0_16px_40px_rgba(41,39,34,0.06)]"
             >
               <Image
-                src="/images/studio-about.jpg"
+                src="/images/home-intro-studio.jpg"
                 alt="Interior design studio workspace with material samples and mood boards"
                 fill
                 className="object-cover"

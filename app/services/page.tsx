@@ -20,7 +20,7 @@ export default function ServicesPage() {
         badge="Our Services & Capabilities"
         title="Thoughtfully designed, functional and aesthetically refined spaces"
         description="We work across interior design and 3D visualisation, helping clients and design firms translate ideas into well-planned, visually compelling spaces. Our approach combines creativity, functionality, material exploration and attention to detail."
-        image="/images/service-material-palette.jpg"
+        image="/images/banner-services.jpg"
         imageAlt="Interior design materials, stone samples, timber and textiles palette"
         meta={[
           { label: "Studio Offerings", value: `${services.length} Disciplines` },
@@ -73,7 +73,7 @@ export default function ServicesPage() {
                     >
                       <div className="relative aspect-[4/3] rounded-[1px] overflow-hidden bg-[#EAE5DC] group">
                         <Image
-                          src={service.image || "/images/hero-living-room.jpg"}
+                          src={service.image || "/images/hero-main-living.jpg"}
                           alt={`${service.primaryKeyword || service.title} — Quintessence Atelier`}
                           fill
                           className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -238,7 +238,7 @@ export default function ServicesPage() {
             <div className="lg:col-span-6">
               <div className="relative aspect-[4/3] rounded-[2px] overflow-hidden border border-beige/80 shadow-[0_20px_45px_rgba(41,39,34,0.12)] bg-[#EAE5DC]">
                 <Image
-                  src="/images/hero-living-room-exact.jpg"
+                  src="/images/services-showcase.jpg"
                   alt="3D Interior Visualisation and Rendering by Quintessence Atelier"
                   fill
                   className="object-cover"
@@ -282,7 +282,7 @@ export default function ServicesPage() {
       <section className="relative py-24 sm:py-32 lg:py-36 bg-charcoal text-ivory overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/cta-architectural.jpg"
+            src="/images/cta-services.jpg"
             alt=""
             fill
             className="object-cover opacity-20 mix-blend-luminosity"

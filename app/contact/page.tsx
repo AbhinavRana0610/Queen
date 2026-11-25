@@ -44,7 +44,7 @@ export default function ContactPage() {
         badge="Start a Conversation"
         title="Let’s begin a conversation about your space"
         description="Whether you are embarking on a residential sanctuary, crafting an immersive commercial space, or seeking 3D visualisation services for your design firm, we welcome your enquiry."
-        image="/images/cta-architectural.jpg"
+        image="/images/banner-contact.jpg"
         imageAlt="Modern architectural interior stairs and atmospheric lighting"
         meta={[
           { label: "Studio Founder", value: founder.name },
@@ -150,7 +150,7 @@ export default function ContactPage() {
               <Reveal delay={0.15}>
                 <div className="relative aspect-[16/10] overflow-hidden rounded-[2px] border border-beige/80 shadow-sm">
                   <Image
-                    src="/images/cta-architectural.jpg"
+                    src="/images/contact-studio-entrance.jpg"
                     alt="Quintessence Atelier interior aesthetic"
                     fill
                     className="object-cover"

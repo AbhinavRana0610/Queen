@@ -10,7 +10,7 @@ export function HeroSection() {
       {/* Background Image — pristine luxury interior */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/hero-living-room-exact.jpg"
+          src="/images/hero-main-living.jpg"
           alt="Sun-drenched living room with travertine fireplace, built-in shelving, travertine coffee table, and bouclé furnishings"
           fill
           className="object-cover object-center"
@@ -19,8 +19,9 @@ export function HeroSection() {
           quality={95}
         />
 
-        {/* Ultra-subtle minimal tint preserving natural photograph clarity */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#F7F4EE]/10 via-transparent to-transparent pointer-events-none z-0" />
+        {/* Editorial warm ivory scrim on left for crisp text legibility, fading to clear photo on right */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#FAF8F5]/92 via-[#FAF8F5]/78 md:via-[#FAF8F5]/55 to-transparent pointer-events-none z-0" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#FAF8F5]/50 via-transparent to-[#FAF8F5]/30 pointer-events-none z-0" />
       </div>
 
       {/* Hero Main Content — split grid with typography on left and circular collage on right */}
@@ -35,8 +36,8 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="flex items-center gap-3 mb-3.5 sm:mb-4 lg:mb-5"
             >
-              <span className="w-7 sm:w-8 h-[1px] bg-charcoal/50 inline-block" />
-              <span className="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-charcoal/70 font-medium">
+              <span className="w-7 sm:w-8 h-[1px] bg-charcoal/70 inline-block" />
+              <span className="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-charcoal/85 font-medium">
                 SPACES. INTERIORS. CRAFT.
               </span>
             </motion.div>
@@ -147,8 +148,8 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.7 }}
           className="flex items-center gap-3 py-1"
         >
-          <span className="w-7 sm:w-8 h-[1px] bg-charcoal/45 inline-block" />
-          <span className="text-[11px] sm:text-xs font-serif italic text-charcoal/75 tracking-wide">
+          <span className="w-7 sm:w-8 h-[1px] bg-charcoal/65 inline-block" />
+          <span className="text-[11px] sm:text-xs font-serif italic text-charcoal/90 tracking-wide">
             Careful design. Lasting style.
           </span>
         </motion.div>

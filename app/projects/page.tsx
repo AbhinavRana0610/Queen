@@ -23,7 +23,7 @@ export default function ProjectsPage() {
         badge="Curated Portfolio & Visualisations"
         title="Spaces that tell an enduring story"
         description="A curated selection of private residences, commercial environments, and design concepts — blending thoughtful spatial planning, fine craftsmanship, and photorealistic 3D visualisations."
-        image="/images/project-dining.jpg"
+        image="/images/banner-projects.jpg"
         imageAlt="Quintessence Atelier interior architecture and dining design"
         meta={[
           { label: "Typology", value: "Residential, Commercial & 3D Visualisations" },
