@@ -33,7 +33,7 @@ const displayServices: HomeServiceItem[] = [
     title: "Space Planning and Layout Design",
     description: "Better use of the space you already have, with easy movement and more light.",
     slug: "space-planning-layout-design",
-    image: "/images/service-space-planning.jpg",
+    image: "/images/service-space-planning-floorplan.jpg",
   },
   {
     number: "04",
@@ -47,7 +47,7 @@ const displayServices: HomeServiceItem[] = [
     title: "Furniture Design and Custom Furniture Detailing",
     description: "Furniture made to fit your room and the way you use it.",
     slug: "furniture-design-custom-detailing",
-    image: "/images/detail-travertine-table.jpg",
+    image: "/images/service-furniture-tv-console.jpg",
   },
 ];
 

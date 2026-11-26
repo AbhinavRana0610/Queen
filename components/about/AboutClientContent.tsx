@@ -188,8 +188,8 @@ export function AboutClientContent() {
                   <div className="relative bg-[#FAF9F6] p-3 sm:p-4 pb-5 rounded-[2px] border border-[#E8E2D5] shadow-[0_20px_45px_rgba(41,39,34,0.12)]">
                     <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1px] bg-[#EAE5DC]">
                       <Image
-                        src="/images/about-archive-workspace.jpg"
-                        alt="Interior design studio workspace with material samples and mood boards"
+                        src="/images/about-studio-workspace-skyline.png"
+                        alt="Sunlit minimalist studio workspace with wooden desk and city skyline views"
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
                         sizes="(max-width: 1024px) 100vw, 50vw"

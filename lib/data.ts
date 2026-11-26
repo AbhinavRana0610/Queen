@@ -206,7 +206,7 @@ export const services: Service[] = [
       'Space planning is the architectural foundation of exceptional interior design. We analyze structural boundaries, daylight angles, sightlines, and human movement to establish layouts that maximize spatial breathing room and intuitive functionality.',
     idealFor:
       'New construction builds, bare-shell properties, and floorplan renovations where optimizing flow and volume is paramount.',
-    image: '/images/service-space-planning.jpg',
+    image: '/images/service-space-planning-floorplan.jpg',
     insetDetail: '/images/inset-space-planning.jpg',
     slug: 'space-planning-layout-design',
     featured: true,
@@ -307,7 +307,7 @@ export const services: Service[] = [
       'Mass-manufactured furniture rarely fits bespoke room proportions perfectly. Quintessence Atelier designs individual furniture pieces and built-in architectural joinery tailored to the millimeter — from fluted headboards and sculptural stone coffee tables to walk-in dressing suites.',
     idealFor:
       'Clients requiring bespoke, sculptural furniture pieces precisely fitted to room proportions where off-the-shelf items fall short.',
-    image: '/images/detail-travertine-table.jpg',
+    image: '/images/service-furniture-tv-console.jpg',
     insetDetail: '/images/inset-furniture.jpg',
     slug: 'furniture-design-custom-detailing',
     featured: true,
@@ -373,7 +373,7 @@ export const services: Service[] = [
       'Every material has a voice. Our curated tactile approach unites natural stones, honest timbers, hand-applied lime plasters, woven linens, and nuanced paint shades that develop richer character with the passage of time.',
     idealFor:
       'Homeowners and firms looking for harmonious palettes that age gracefully with authentic patinas rather than superficial trends.',
-    image: '/images/service-material-palette.jpg',
+    image: '/images/service-material-marble-bedroom.jpg',
     insetDetail: '/images/inset-materials.jpg',
     slug: 'material-finish-colour-selection',
     featured: false,

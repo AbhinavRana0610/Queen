@@ -46,7 +46,7 @@ const stepsConfig: StepConfig[] = [
     number: "02",
     title: "Plan",
     shortDescription: "We choose a direction and the main design ideas.",
-    image: "/images/process-step-2-new.jpg",
+    image: "/images/process-step-2-plan-concept.jpg",
     photoAspect: "aspect-[4/3.1]",
     cardRotation: "rotate-[1.5deg]",
     cardHoverRotation: "group-hover:rotate-[0deg]",
